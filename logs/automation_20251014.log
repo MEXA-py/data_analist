@@ -1,0 +1,21 @@
+2025-10-14 07:20:01,589 - INFO - ============================================================
+2025-10-14 07:20:01,590 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-10-14 07:20:01,591 - INFO - 📅 Fecha/Hora inicio: 2025-10-14 07:20:01
+2025-10-14 07:20:01,591 - INFO - ============================================================
+2025-10-14 07:20:01,591 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-10-14 07:20:01,593 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-10-14 07:20:25,953 - INFO - Output de base_marcarle_retenciones/emergencias/extracion_correo_jhoan.py:
+Archivo 'promass_out_20251013_000000000000.csv' guardado en: C:\Users\Promass\Documents\HILARIO\proyecto_etl\input\promass_out_20251013_000000000000.csv
+
+2025-10-14 07:20:25,960 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-10-14 07:20:25,961 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-14 07:20:35,964 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-10-14 07:20:35,979 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-10-14 07:30:36,038 - ERROR - ⏰ TIMEOUT: Carga JSON a SQL Server excedió 10 minutos
+2025-10-14 07:30:36,120 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-10-14 07:30:36,130 - INFO - ============================================================
+2025-10-14 07:30:36,131 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-10-14 07:30:36,131 - INFO - 📅 Hora fin: 2025-10-14 07:30:36
+2025-10-14 07:30:36,132 - INFO - ⏱️ Duración total: 0:10:34.541049
+2025-10-14 07:30:36,132 - INFO - ✅ Scripts exitosos: 1/4
+2025-10-14 07:30:36,132 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES

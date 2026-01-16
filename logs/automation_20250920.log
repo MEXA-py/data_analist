@@ -1,0 +1,56 @@
+2025-09-20 08:27:05,345 - INFO - ============================================================
+2025-09-20 08:27:05,347 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-20 08:27:05,348 - INFO - 📅 Fecha/Hora inicio: 2025-09-20 08:27:05
+2025-09-20 08:27:05,349 - INFO - ============================================================
+2025-09-20 08:27:05,349 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-20 08:27:05,387 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-20 08:27:17,078 - ERROR - ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 29, in <module>
+    email_input = wait.until(EC.presence_of_element_located((By.XPATH, '//input[@formcontrolname="email"]')))
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=140.0.7339.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7fee030f5+79493]
+	GetHandleVerifier [0x0x7ff7fee03150+79584]
+	(No symbol) [0x0x7ff7feb801ba]
+	(No symbol) [0x0x7ff7feb6c085]
+	(No symbol) [0x0x7ff7feb912ca]
+	(No symbol) [0x0x7ff7fec07f76]
+	(No symbol) [0x0x7ff7fec284c2]
+	(No symbol) [0x0x7ff7fec004e3]
+	(No symbol) [0x0x7ff7febc8e92]
+	(No symbol) [0x0x7ff7febc9c63]
+	GetHandleVerifier [0x0x7ff7ff0c0dbd+2954061]
+	GetHandleVerifier [0x0x7ff7ff0bb02a+2930106]
+	GetHandleVerifier [0x0x7ff7ff0db357+3061991]
+	GetHandleVerifier [0x0x7ff7fee1d60e+187294]
+	GetHandleVerifier [0x0x7ff7fee2557f+219919]
+	GetHandleVerifier [0x0x7ff7fee0c294+116772]
+	GetHandleVerifier [0x0x7ff7fee0c449+117209]
+	GetHandleVerifier [0x0x7ff7fedf2618+11176]
+	BaseThreadInitThunk [0x0x7fffc0d1e8d7+23]
+	RtlUserThreadStart [0x0x7fffc1a48d9c+44]
+
+
+2025-09-20 08:27:17,083 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-09-20 08:27:17,083 - INFO - ============================================================
+2025-09-20 08:27:17,083 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-20 08:27:17,084 - INFO - 📅 Hora fin: 2025-09-20 08:27:17
+2025-09-20 08:27:17,084 - INFO - ⏱️ Duración total: 0:00:11.738225
+2025-09-20 08:27:17,084 - INFO - ✅ Scripts exitosos: 0/4
+2025-09-20 08:27:17,085 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES

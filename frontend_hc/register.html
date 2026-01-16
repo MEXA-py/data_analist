@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registrar usuario</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <h2>Registro de usuario</h2>
+
+  <form id="registerForm">
+    <label>Número de empleado:</label>
+    <input id="regNum" required /><br /><br />
+
+    <label>Nombre:</label>
+    <input id="regNom" required /><br /><br />
+
+    <label>Contraseña:</label>
+    <input id="regPwd" type="password" required /><br /><br />
+
+    <label>Rol:</label>
+    <select id="regRol" required>
+      <option value="admin">Admin</option>
+      <option value="agente">Agente</option>
+      <option value="supervisor">Supervisor</option>
+      <option value="coordinador">Coordinador</option>
+      <option value="gerente">Gerente</option>
+      <option value="rh">RH</option>
+    </select><br /><br />
+
+    <button type="submit">Registrar</button>
+  </form>
+
+  <p id="msg"></p>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

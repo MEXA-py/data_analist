@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrusel Vanilla 21 : 9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- =======  ESTILOS  ======= -->
+<style>
+:root{
+  /* Mantiene proporción 21:9   + límites razonables */
+  --hero-h: clamp(300px, calc(100vw * 9 / 21), 780px);
+
+  /* Indicadores */
+  --dot-size: 1.1rem;
+  --dot-color: #888;
+  --dot-active: #fff;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:sans-serif}
+
+.carousel{
+  width:100vw;
+  height:var(--hero-h);
+  overflow:hidden;
+  position:relative;
+  background:#0d0473;
+}
+
+/* Pista y diapositivas */
+.track{
+  display:flex;height:100%;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:start}
+.slide a,.slide img{display:block;width:100%;height:100%}
+.slide img{object-fit:cover}
+
+/* Flechas */
+.ctrl{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:3rem;height:3rem;border:none;border-radius:50%;
+  background:#ffffff66;backdrop-filter:blur(2px);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+}
+.ctrl svg{width:1.25rem;height:1.25rem;pointer-events:none}
+.ctrl:hover{background:#ffffffa0}
+#prev{left:.75rem} #next{right:.75rem}
+
+/* Indicadores */
+.dots{
+  position:absolute;bottom:.85rem;left:50%;
+  transform:translateX(-50%);
+  display:flex;gap:.7rem;
+}
+.dot{
+  width:var(--dot-size);height:var(--dot-size);border:none;cursor:pointer;
+  border-radius:50%;background:var(--dot-color);opacity:.7;
+}
+.dot.active,
+.dot[aria-current="true"]{background:var(--dot-active);opacity:1}
+
+/* Oculta scrollbar WebKit */
+.track::-webkit-scrollbar{display:none}
+</style>
+</head>
+
+
+<body>
+
+<!-- =======  CARRUSEL ======= -->
+<section class="carousel" aria-label="Carrusel de banners">
+  
+  <!-- Flechas -->
+  <button id="prev" class="ctrl" aria-label="Anterior">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M15 18L9 12L15 6"/></svg>
+  </button>
+  <button id="next" class="ctrl" aria-label="Siguiente">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M9 6L15 12L9 18"/></svg>
+  </button>
+
+  <!-- Slides -->
+  <div class="track" id="track">
+
+    <div class="slide">
+      <a href="https://sites.google.com/tusitio/menus">
+        <img src="https://i.ibb.co/V0RDb9Lw/menu-21x9.jpg" alt="Menú del comedor corporativo">
+      </a>
+    </div>
+
+    <div class="slide">
+      <a href="https://sites.google.com/tusitio/vacantes/agente">
+        <img src="https://i.ibb.co/Q3QSnHmK/vacante-agente-21x9.jpg" alt="Vacante Agente Telefónico">
+      </a>
+    </div>
+
+    <div class="slide">
+      <a href="https://sites.google.com/tusitio/vacantes/representante">
+        <img src="https://i.ibb.co/5hc1dgpf/vacante-representante-21x9.jpg" alt="Vacante Representante de Call Center">
+      </a>
+    </div>
+
+    <div class="slide">
+      <a href="https://sites.google.com/gpmass.com/adrian-25/experiencias-pif/nuevo-script-experiencias">
+        <img src="https://i.ibb.co/HDQf7jCv/experiencias-21x9.jpg" alt="Experiencias PIF">
+      </a>
+    </div>
+
+    <div class="slide">
+      <a href="https://sites.google.com/gpmass.com/adrian-25/experiencias-pif">
+        <img src="https://i.ibb.co/9HHVkhWM/valores-21x9.jpg" alt="Nuestros valores">
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Indicadores -->
+  <div class="dots" id="dots" role="tablist"></div>
+</section>
+
+
+<!-- =======  SCRIPT ======= -->
+<script>
+const track = document.getElementById('track');
+const slides = [...track.children];
+const dots   = document.getElementById('dots');
+
+/* Crear indicadores */
+slides.forEach((_,i)=>{
+  const b=document.createElement('button');
+  b.className='dot';
+  b.ariaLabel='Diapositiva '+(i+1);
+  if(i===0){b.classList.add('active'); b.setAttribute('aria-current','true');}
+  b.onclick=()=>go(i);
+  dots.appendChild(b);
+});
+
+/* Flechas */
+document.getElementById('prev').onclick = ()=>go(active()-1);
+document.getElementById('next').onclick = ()=>go(active()+1);
+
+/* Sincroniza al hacer swipe */
+track.addEventListener('scroll',()=>{
+  const i=Math.round(track.scrollLeft/track.clientWidth);
+  update(i);
+});
+
+/* Helpers */
+const active = ()=>[...dots.children].findIndex(d=>d.classList.contains('active'));
+function go(i){
+  if(i<0) i=slides.length-1;
+  if(i>=slides.length) i=0;
+  track.scrollTo({left:i*track.clientWidth,behavior:'smooth'});
+  update(i);
+}
+function update(i){
+  [...dots.children].forEach((d,j)=>{
+    if(j===i){
+      d.classList.add('active');
+      d.setAttribute('aria-current','true');
+    }else{
+      d.classList.remove('active');
+      d.removeAttribute('aria-current');
+    }
+  });
+}
+
+/* Autoplay: cambia de slide cada 3 s */
+let auto = setInterval(()=>go(active()+1), 3000);
+
+/* Pausar autoplay al pasar el ratón / enfocarlo (opcional) */
+track.addEventListener('mouseenter', ()=>clearInterval(auto));
+track.addEventListener('mouseleave', ()=>auto = setInterval(()=>go(active()+1), 3000));
+</script>
+
+</body>
+</html>

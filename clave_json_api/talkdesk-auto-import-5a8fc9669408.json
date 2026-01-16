@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "talkdesk-auto-import",
+  "private_key_id": "5a8fc9669408900d70e0cf50fdf0617960bdc9d5",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCWIwxxQkJdGAXo\npC+sRGSaAArRp6jC+XXtGnHyyqH31xIFS0f/kUIjDfuldKsdmrXA6IkiVKHUBMPU\n3njaMfvPzLi483A419OLOBx7+N1ndTHPTAZBnl2JJJMu9roI/hytg2q2awqTpJhv\ndOOujpi0fkOqbCqncujgkzFMtRIZO8mCxNzYBifOFE3HQuFK37CeZKAulgLtur/n\nHgLmfBSfo2DTVA7y33x1IFgAw534Z35AitUyqW/xitIN5GIWworgapxJyHzbv1gh\nbwChQSHqra+d7/KtrLO3G7l4fdFsNR97ee8mEBOM9piGum/8lQzTOiZ0zy6ay8K1\neOiwqFidAgMBAAECggEAA7rosPqss+voH6zOm2jSmAnmuuk/teJlRegJizbyGbp/\n8d46MnUNL9pF1YlFxBVHLT0JxS7Vm3Mn22bQmVkzEKldMIkp0Vu5X4TcHk9jTtH4\nVBZnNGOnHsRoHLtYCWeo1j3E3bXgnCTzfZdpnblgvWFCtJ393E2sUAIQMD/ybGqI\nVocDg/YtDx1nBQ5wIX6qrjSwMru2u9gWgWC+VMJxL4tGeb6cJ8oqxw9x6q7yBeFn\njiKEMVYfmfPIXOmKvctcjRwSoYihFVTMzmXPo3WO4FPO5uLdcFqYv1AaYN/BwQ/E\n3Hy639zGsLFN6OmK5E+ea1uiLSVFt2Y6WziGQnvvcQKBgQDRgCkajEeeFgQB8gws\n8savy6mb0t5ZmN8LK9txrzo7I8ObBPkhr8UfwESL11UFjxVEbQ7y6kkKb/5P407i\nvPscODDdq0JbfBzUqUdBVt9u3ndxfqaTA+STX6jM9+xJp6fo+FG5ffVcvIhTiu7H\n6lYL+4A6qGmOH9sJj3keRh9yDQKBgQC3ddZvo6RHPwHZiZh35u2fArRZoBWbpNWt\nMKrQLv/S9hUlq5hguDk07q6ZZcnU2iQNKxXzhZratGPG9eO7R14dzyiHsSdEPoSo\nnyrs4eAYFQbXxzL/K/83qg3qqI+LfbfzYG9+PYWoUK/k9tm4NbLNRuAU8n4Yzugd\nRNV2EGos0QKBgQC5S56PUZWieBxxUBF+y/f50qugG+D35CMasV61bWOWnSpL+RkU\nt28lhxvZh8o2UXhg/gijx550sdt/8y95keaT7gsidHALlHm3ikVwwBJ88B067+cK\nzv2jb49QQtPlzXjQsJkv8/1JWaNGKPLLNTOIA5lFyGEcCIbmLNTWdvUnHQKBgF5K\n/pAat5C23aiFhAv8cR1NMozuLqz0p66AWQrvXSV8vZnC/GqZxS1jj/Hf00DHbcgm\n4P1tKg5GsRHNx+K157XCh75WWyxERcK1LEbcQWWfSQkWpStp3Z8qlESLplu3nhhE\n9IkZ7dx4vC8egQCg+OlxCDM7/3uYvMxuWJh6D1hBAoGAW3rgAAluvOxv5qDQEgpX\nWunh8z7kgHQe57V9UMC72S0rs6IkTre4lpckjH9eWy1HS4KOlDt53zBXFoE4fAic\nh2tpynmrIp7EA4FrpIrgFq4aZViDLRn2+SnHk/dF24ZCU/ntcQ25SCcvrV8gBK6R\nHMh7jmTZsaGcxE+oXDbyKQI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "talkdesk-sheets-bot@talkdesk-auto-import.iam.gserviceaccount.com",
+  "client_id": "106538634186509783348",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/talkdesk-sheets-bot%40talkdesk-auto-import.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

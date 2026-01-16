@@ -1,0 +1,18 @@
+2025-10-13 07:20:01,450 - INFO - ============================================================
+2025-10-13 07:20:01,450 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-10-13 07:20:01,451 - INFO - 📅 Fecha/Hora inicio: 2025-10-13 07:20:01
+2025-10-13 07:20:01,451 - INFO - ============================================================
+2025-10-13 07:20:01,451 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-10-13 07:20:01,452 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-10-13 07:20:18,949 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-10-13 07:20:18,955 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-13 07:20:28,960 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-10-13 07:20:28,961 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-10-13 07:30:29,027 - ERROR - ⏰ TIMEOUT: Carga JSON a SQL Server excedió 10 minutos
+2025-10-13 07:30:29,053 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-10-13 07:30:29,053 - INFO - ============================================================
+2025-10-13 07:30:29,082 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-10-13 07:30:29,083 - INFO - 📅 Hora fin: 2025-10-13 07:30:29
+2025-10-13 07:30:29,083 - INFO - ⏱️ Duración total: 0:10:27.603350
+2025-10-13 07:30:29,084 - INFO - ✅ Scripts exitosos: 1/4
+2025-10-13 07:30:29,084 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES

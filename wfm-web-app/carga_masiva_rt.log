@@ -1,0 +1,23 @@
+2025-11-20 10:25:27,621 - INFO - ✅ Último archivo encontrado: C:/Users/Promass/Downloads\Studio Flow Execution Report 2025-11-20T1021.json_label
+2025-11-20 10:25:27,621 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-11-20 10:25:27,622 - INFO - 🔍 Analizando muestra de datos...
+2025-11-20 10:25:27,633 - INFO - 📊 Longitudes máximas detectadas: {
+  "flow_execution_id": 32,
+  "interaction_id": 32,
+  "destination_number": 13,
+  "origin_number": 13,
+  "flow_name": 35,
+  "flow_id": 32,
+  "component_title": 26,
+  "step_name": 35,
+  "time_in_step": 8,
+  "step_execution_order": 2,
+  "call_sid": 34,
+  "exit": 38,
+  "timestamp": 19
+}
+2025-11-20 10:25:39,936 - ERROR - ⚠️ Error en lote: ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not allocate space for object 'dbo.wfm_studio_flow_execution_report' in database 'wfm_ivr' because the 'PRIMARY' filegroup is full. Create disk space by deleting unneeded files, dropping objects in the filegroup, adding additional files to the filegroup, or setting autogrowth on for existing files in the filegroup. (1105) (SQLExecute)"). Reintentando individual...
+2025-11-20 10:28:28,269 - WARNING - ⚠️ Guardados 28257 registros problemáticos en registros_problematicos_20251120_102827.csv
+2025-11-20 10:28:28,270 - INFO - ✅ Registros procesados: 42428
+2025-11-20 10:28:28,270 - INFO - ✅ Registros exitosos: 42428
+2025-11-20 10:28:28,270 - INFO - 🏁 Proceso finalizado.

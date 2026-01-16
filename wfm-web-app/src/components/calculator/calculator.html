@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora WFM</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>Calculadora de Gestión de Fuerza Laboral</h1>
+        <div class="input-section">
+            <label for="gastoTotal">Gasto Total Mensual (MXN)</label>
+            <input type="text" id="gastoTotal" placeholder="Ej: 100,000" oninput="formatInput(this)">
+        </div>
+        <div class="input-section">
+            <label for="gastoPeaje">Gasto en Peaje Mensual (MXN)</label>
+            <input type="text" id="gastoPeaje" placeholder="Ej: 5,000" oninput="formatInput(this)">
+        </div>
+        <button class="calculate-btn" onclick="calcularBeneficios()">Calcular Mis Beneficios</button>
+        <div id="results" class="results-grid"></div>
+    </div>
+    <script src="../../assets/js/scripts.js"></script>
+    <script src="calculator.js"></script>
+</body>
+</html>

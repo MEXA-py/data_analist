@@ -1,0 +1,32 @@
+2025-09-17 08:09:32,834 - INFO - ============================================================
+2025-09-17 08:09:32,869 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-17 08:09:32,870 - INFO - 📅 Fecha/Hora inicio: 2025-09-17 08:09:32
+2025-09-17 08:09:32,870 - INFO - ============================================================
+2025-09-17 08:09:32,871 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-17 08:09:32,887 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-17 08:10:52,350 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-09-17 08:10:52,351 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-17 08:11:02,353 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-09-17 08:11:02,354 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-09-17 08:11:24,146 - INFO - ✅ Completado exitosamente: Carga JSON a SQL Server
+2025-09-17 08:11:24,147 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-17 08:11:34,148 - INFO - 📋 Paso 3/4: Consulta SQL y carga Google Sheets
+2025-09-17 08:11:34,150 - INFO - 🚀 Iniciando: Consulta SQL y carga Google Sheets
+2025-09-17 08:11:54,551 - INFO - Output de base_marcarle_retenciones/query_sql_carga_sheet.py:
+Datos completos subidos a hoja bdd.
+
+2025-09-17 08:11:54,551 - INFO - ✅ Completado exitosamente: Consulta SQL y carga Google Sheets
+2025-09-17 08:11:54,552 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-17 08:12:04,553 - INFO - 📋 Paso 4/4: Envío de correo de resumen
+2025-09-17 08:12:04,555 - INFO - 🚀 Iniciando: Envío de correo de resumen
+2025-09-17 08:12:06,046 - INFO - Output de base_marcarle_retenciones/correo_retencion.py:
+Correo enviado correctamente.
+
+2025-09-17 08:12:06,047 - INFO - ✅ Completado exitosamente: Envío de correo de resumen
+2025-09-17 08:12:06,048 - INFO - ⏱️ Esperando 5 segundos antes del siguiente paso...
+2025-09-17 08:12:11,049 - INFO - ============================================================
+2025-09-17 08:12:11,051 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-17 08:12:11,054 - INFO - 📅 Hora fin: 2025-09-17 08:12:11
+2025-09-17 08:12:11,054 - INFO - ⏱️ Duración total: 0:02:38.215500
+2025-09-17 08:12:11,056 - INFO - ✅ Scripts exitosos: 4/4
+2025-09-17 08:12:11,057 - INFO - 🎉 PROCESO COMPLETADO EXITOSAMENTE

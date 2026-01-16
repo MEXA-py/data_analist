@@ -1,0 +1,119 @@
+2025-10-08 08:09:00,320 - INFO - ============================================================
+2025-10-08 08:09:00,321 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-10-08 08:09:00,322 - INFO - 📅 Fecha/Hora inicio: 2025-10-08 08:09:00
+2025-10-08 08:09:00,322 - INFO - ============================================================
+2025-10-08 08:09:00,323 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-10-08 08:09:00,334 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-10-08 22:16:36,211 - INFO - ============================================================
+2025-10-08 22:16:36,212 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-10-08 22:16:36,212 - INFO - 📅 Fecha/Hora inicio: 2025-10-08 22:16:36
+2025-10-08 22:16:36,212 - INFO - ============================================================
+2025-10-08 22:16:36,212 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-10-08 22:16:36,212 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-10-08 22:16:54,640 - INFO - Output de base_marcarle_retenciones/emergencias/extracion_correo_jhoan.py:
+Archivo 'promass_out_20251007_000000000000.csv' guardado en: C:\Users\Promass\Documents\HILARIO\proyecto_etl\input\promass_out_20251007_000000000000.csv
+
+2025-10-08 22:16:54,641 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-10-08 22:16:54,641 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-08 22:17:04,642 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-10-08 22:17:04,644 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-10-08 22:17:05,270 - ERROR - ❌ ERROR en Carga JSON a SQL Server: Código 1
+2025-10-08 22:17:05,272 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-10-08 22:17:05,272 - INFO - ============================================================
+2025-10-08 22:17:05,273 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-10-08 22:17:05,273 - INFO - 📅 Hora fin: 2025-10-08 22:17:05
+2025-10-08 22:17:05,273 - INFO - ⏱️ Duración total: 0:00:29.061245
+2025-10-08 22:17:05,273 - INFO - ✅ Scripts exitosos: 1/4
+2025-10-08 22:17:05,273 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES
+2025-10-08 22:29:14,725 - INFO - ============================================================
+2025-10-08 22:29:14,726 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-10-08 22:29:14,726 - INFO - 📅 Fecha/Hora inicio: 2025-10-08 22:29:14
+2025-10-08 22:29:14,726 - INFO - ============================================================
+2025-10-08 22:29:14,726 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-10-08 22:29:14,727 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-10-08 22:29:32,099 - INFO - Output de base_marcarle_retenciones/emergencias/extracion_correo_jhoan.py:
+Archivo 'promass_out_20251007_000000000000.csv' guardado en: C:\Users\Promass\Documents\HILARIO\proyecto_etl\input\promass_out_20251007_000000000000.csv
+
+2025-10-08 22:29:32,100 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-10-08 22:29:32,100 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-08 22:29:42,100 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-10-08 22:29:42,101 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-10-08 22:29:42,978 - ERROR - ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 140, in <module>
+    cargar_archivo(latest)
+    ~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 108, in cargar_archivo
+    print(f"\U0001f4c2 Leyendo {path} ")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4c2' in position 0: character maps to <undefined>
+
+2025-10-08 22:29:42,981 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-10-08 22:29:42,981 - INFO - ============================================================
+2025-10-08 22:29:42,981 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-10-08 22:29:42,981 - INFO - 📅 Hora fin: 2025-10-08 22:29:42
+2025-10-08 22:29:42,981 - INFO - ⏱️ Duración total: 0:00:28.256240
+2025-10-08 22:29:42,982 - INFO - ✅ Scripts exitosos: 1/4
+2025-10-08 22:29:42,982 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES
+2025-10-08 22:32:40,321 - INFO - ============================================================
+2025-10-08 22:32:40,321 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-10-08 22:32:40,321 - INFO - 📅 Fecha/Hora inicio: 2025-10-08 22:32:40
+2025-10-08 22:32:40,322 - INFO - ============================================================
+2025-10-08 22:32:40,322 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-10-08 22:32:40,322 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-10-08 22:32:55,900 - INFO - Output de base_marcarle_retenciones/emergencias/extracion_correo_jhoan.py:
+Archivo 'promass_out_20251007_000000000000.csv' guardado en: C:\Users\Promass\Documents\HILARIO\proyecto_etl\input\promass_out_20251007_000000000000.csv
+
+2025-10-08 22:32:55,901 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-10-08 22:32:55,901 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-08 22:33:05,902 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-10-08 22:33:05,902 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-10-08 22:35:17,512 - ERROR - ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 140, in <module>
+    cargar_archivo(latest)
+    ~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 122, in cargar_archivo
+    insert_dataframe(cursor, table_name, df)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 104, in insert_dataframe
+    print(f"\u2705 Insertadas {min(start+batch, total)}/{total}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+Output: Leyendo archivo: C:\Users\Promass\Documents\HILARIO\proyecto_etl\input\promass_out_20251007_000000000000.csv
+
+2025-10-08 22:35:17,513 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-10-08 22:35:17,513 - INFO - ============================================================
+2025-10-08 22:35:17,513 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-10-08 22:35:17,514 - INFO - 📅 Hora fin: 2025-10-08 22:35:17
+2025-10-08 22:35:17,514 - INFO - ⏱️ Duración total: 0:02:37.192555
+2025-10-08 22:35:17,514 - INFO - ✅ Scripts exitosos: 1/4
+2025-10-08 22:35:17,514 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES
+2025-10-08 22:50:14,069 - INFO - ============================================================
+2025-10-08 22:50:14,070 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-10-08 22:50:14,070 - INFO - 📅 Fecha/Hora inicio: 2025-10-08 22:50:14
+2025-10-08 22:50:14,070 - INFO - ============================================================
+2025-10-08 22:50:14,070 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-10-08 22:50:14,071 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-10-08 22:50:29,489 - INFO - Output de base_marcarle_retenciones/emergencias/extracion_correo_jhoan.py:
+Archivo 'promass_out_20251007_000000000000.csv' guardado en: C:\Users\Promass\Documents\HILARIO\proyecto_etl\input\promass_out_20251007_000000000000.csv
+
+2025-10-08 22:50:29,490 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-10-08 22:50:29,490 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-08 22:50:39,491 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-10-08 22:50:39,492 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-10-08 23:00:39,509 - ERROR - ⏰ TIMEOUT: Carga JSON a SQL Server excedió 10 minutos
+2025-10-08 23:00:39,511 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-10-08 23:00:39,512 - INFO - ============================================================
+2025-10-08 23:00:39,512 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-10-08 23:00:39,512 - INFO - 📅 Hora fin: 2025-10-08 23:00:39
+2025-10-08 23:00:39,512 - INFO - ⏱️ Duración total: 0:10:25.442205
+2025-10-08 23:00:39,513 - INFO - ✅ Scripts exitosos: 1/4
+2025-10-08 23:00:39,513 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES

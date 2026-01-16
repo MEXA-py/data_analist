@@ -1,0 +1,225 @@
+2025-09-18 07:20:02,754 - INFO - ============================================================
+2025-09-18 07:20:02,754 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-18 07:20:02,755 - INFO - 📅 Fecha/Hora inicio: 2025-09-18 07:20:02
+2025-09-18 07:20:02,755 - INFO - ============================================================
+2025-09-18 07:20:02,756 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-18 07:20:02,757 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-18 07:21:18,769 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-09-18 07:21:18,773 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-18 07:21:28,775 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-09-18 07:21:28,789 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-09-18 07:22:51,783 - INFO - ✅ Completado exitosamente: Carga JSON a SQL Server
+2025-09-18 07:22:51,785 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-18 07:23:01,786 - INFO - 📋 Paso 3/4: Consulta SQL y carga Google Sheets
+2025-09-18 07:23:01,786 - INFO - 🚀 Iniciando: Consulta SQL y carga Google Sheets
+2025-09-18 07:23:14,808 - ERROR - ❌ ERROR en Consulta SQL y carga Google Sheets: Código 1
+Error: C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\query_sql_carga_sheet.py:56: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  df = pd.read_sql(query, conn)
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x000001B7CAC4CCD0>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B7CAC4CCD0>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\transport\requests.py", line 187, in __call__
+    response = self.session.request(
+        method, url, data=body, headers=headers, timeout=timeout, **kwargs
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\requests\adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B7CAC4CCD0>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\query_sql_carga_sheet.py", line 67, in <module>
+    spreadsheet = gc.open_by_key("1UlZpocROH25iQamH9DMgbDIAo77inhTOlsQrKL8DbQw")  # reemplaza con el nombre real
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\client.py", line 168, in open_by_key
+    spreadsheet = Spreadsheet(self.http_client, {"id": key})
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\spreadsheet.py", line 29, in __init__
+    metadata = self.fetch_sheet_metadata()
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\spreadsheet.py", line 230, in fetch_sheet_metadata
+    return self.client.fetch_sheet_metadata(self.id, params=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\http_client.py", line 305, in fetch_sheet_metadata
+    r = self.request("get", url, params=params)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\http_client.py", line 114, in request
+    response = self.session.request(
+        method=method,
+    ...<6 lines>...
+        timeout=self.timeout,
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\transport\requests.py", line 535, in request
+    self.credentials.before_request(auth_request, method, url, request_headers)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\credentials.py", line 239, in before_request
+    self._blocking_refresh(request)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\credentials.py", line 202, in _blocking_refresh
+    self.refresh(request)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\oauth2\service_account.py", line 448, in refresh
+    access_token, expiry, _ = _client.jwt_grant(
+                              ~~~~~~~~~~~~~~~~~^
+        request, self._token_uri, assertion
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\oauth2\_client.py", line 299, in jwt_grant
+    response_data = _token_endpoint_request(
+        request,
+    ...<5 lines>...
+        },
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\oauth2\_client.py", line 259, in _token_endpoint_request
+    response_status_ok, response_data, retryable_error = _token_endpoint_request_no_throw(
+                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<6 lines>...
+        **kwargs
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\oauth2\_client.py", line 192, in _token_endpoint_request_no_throw
+    response = request(
+        method="POST", url=token_uri, headers=headers_to_use, body=body, **kwargs
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\transport\requests.py", line 194, in __call__
+    raise new_exc from caught_exc
+google.auth.exceptions.TransportError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B7CAC4CCD0>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+2025-09-18 07:23:14,812 - WARNING - ⚠️ Fallo no crítico. Continuando con siguientes pasos...
+2025-09-18 07:23:15,322 - INFO - 📋 Paso 4/4: Envío de correo de resumen
+2025-09-18 07:23:15,322 - INFO - 🚀 Iniciando: Envío de correo de resumen
+2025-09-18 07:23:15,560 - INFO - Output de base_marcarle_retenciones/correo_retencion.py:
+Error al enviar correo: [Errno 11001] getaddrinfo failed
+
+2025-09-18 07:23:15,560 - INFO - ✅ Completado exitosamente: Envío de correo de resumen
+2025-09-18 07:23:15,561 - INFO - ⏱️ Esperando 5 segundos antes del siguiente paso...
+2025-09-18 07:23:20,561 - INFO - ============================================================
+2025-09-18 07:23:20,562 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-18 07:23:20,564 - INFO - 📅 Hora fin: 2025-09-18 07:23:20
+2025-09-18 07:23:20,565 - INFO - ⏱️ Duración total: 0:03:17.807636
+2025-09-18 07:23:20,565 - INFO - ✅ Scripts exitosos: 3/4
+2025-09-18 07:23:20,565 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES
+2025-09-18 08:20:30,624 - INFO - ============================================================
+2025-09-18 08:20:30,625 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-18 08:20:30,625 - INFO - 📅 Fecha/Hora inicio: 2025-09-18 08:20:30
+2025-09-18 08:20:30,625 - INFO - ============================================================
+2025-09-18 08:20:30,625 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-18 08:20:30,625 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-18 08:21:40,800 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-09-18 08:21:40,802 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-18 08:21:50,804 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-09-18 08:21:50,805 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-09-18 08:22:15,473 - INFO - ✅ Completado exitosamente: Carga JSON a SQL Server
+2025-09-18 08:22:15,474 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-18 08:22:25,476 - INFO - 📋 Paso 3/4: Consulta SQL y carga Google Sheets
+2025-09-18 08:22:25,477 - INFO - 🚀 Iniciando: Consulta SQL y carga Google Sheets
+2025-09-18 08:22:50,384 - INFO - Output de base_marcarle_retenciones/query_sql_carga_sheet.py:
+Datos completos subidos a hoja bdd.
+
+2025-09-18 08:22:50,384 - INFO - ✅ Completado exitosamente: Consulta SQL y carga Google Sheets
+2025-09-18 08:22:50,385 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-18 08:23:00,388 - INFO - 📋 Paso 4/4: Envío de correo de resumen
+2025-09-18 08:23:00,389 - INFO - 🚀 Iniciando: Envío de correo de resumen
+2025-09-18 08:23:02,258 - INFO - Output de base_marcarle_retenciones/correo_retencion.py:
+Correo enviado correctamente.
+
+2025-09-18 08:23:02,259 - INFO - ✅ Completado exitosamente: Envío de correo de resumen
+2025-09-18 08:23:02,260 - INFO - ⏱️ Esperando 5 segundos antes del siguiente paso...
+2025-09-18 08:23:07,262 - INFO - ============================================================
+2025-09-18 08:23:07,263 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-18 08:23:07,265 - INFO - 📅 Hora fin: 2025-09-18 08:23:07
+2025-09-18 08:23:07,266 - INFO - ⏱️ Duración total: 0:02:36.637758
+2025-09-18 08:23:07,267 - INFO - ✅ Scripts exitosos: 4/4
+2025-09-18 08:23:07,267 - INFO - 🎉 PROCESO COMPLETADO EXITOSAMENTE

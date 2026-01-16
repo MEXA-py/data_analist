@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Script Retención PIF Liverpool</title>
+  <style>
+    :root{
+      --primary:#e00398;
+      --secondary:#f2f4f8;
+      --text:#222;
+    }
+    body{
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+      margin:0; padding:2rem;
+      background:#ffffff;
+      color:var(--text);
+    }
+    h1{
+      color:var(--primary);
+      font-size:1.75rem;
+      margin-bottom:1.5rem;
+    }
+    /* ─── Accordion ─────────────────────────────────────── */
+    .accordion details{
+      border:1px solid var(--primary);
+      border-radius:.5rem;
+      margin-bottom:1rem;
+      overflow:hidden;
+      background:var(--secondary);
+    }
+    .accordion summary{
+      list-style:none;
+      cursor:pointer;
+      padding:.75rem 1rem;
+      font-weight:600;
+      color:#fff;
+      background:var(--primary);
+      display:flex; align-items:center; gap:.5rem;
+    }
+    .accordion summary::marker,
+    .accordion summary::-webkit-details-marker{display:none}
+    .number{
+      background:#fff;
+      color:var(--primary);
+      width:1.75rem; height:1.75rem;
+      display:inline-flex; align-items:center; justify-content:center;
+      border-radius:50%; font-weight:700;
+    }
+    .accordion .content{padding:1rem 1.25rem; line-height:1.5;}
+    .accordion h3{margin-top:1rem; color:var(--primary); font-size:1.05rem;}
+    ul{padding-left:1.25rem;}
+    ul li{margin-bottom:.25rem;}
+    strong{color:var(--primary);} 
+  </style>
+</head>
+<body>
+  <h1>Script Retención PIF Liverpool</h1>
+
+  <section class="accordion">
+    <!-- 1. Bienvenida -->
+    <details>
+      <summary><span class="number">1</span> Bienvenida</summary>
+      <div class="content">
+        <p>Gracias por comunicarse a la línea de PIF Liverpool, mi nombre es: (Nombre y Apellido)<br>
+        Tengo el gusto con Sr. /Sita. (Nombre / Apellido)</p>
+
+        <p><strong>NOTA:</strong> En caso de que la llamada no se autentifique o sea transferencia y no aparezcan datos, solicita:</p>
+        <ul>
+          <li>Nombre completo</li>
+          <li>Fecha de nacimiento</li>
+          <li>Correo electrónico</li>
+        </ul>
+        <p>Solicita ayuda a tu supervisor, para que realice la búsqueda en SIS</p>
+
+        <h3>Protocolo de Bienvenida</h3>
+        <p>Dígame por favor, ¡en qué le puedo ayudar? ____________<br>
+        Con gusto le apoyaré en su solicitud.</p>
+
+        <h3>Confirmación de datos (agradece y confirma)</h3>
+        <ul>
+          <li>Nombre completo</li>
+          <li>Fecha de nacimiento</li>
+          <li>Teléfono</li>
+          <li>Correo</li>
+        </ul>
+        <p>Me aparece en sistema activo el programa _____________<br>¿Es correcto?</p>
+      </div>
+    </details>
+
+    <!-- 2. Perfilamiento -->
+    <details>
+      <summary><span class="number">2</span> Perfilamiento</summary>
+      <div class="content">
+        <ul>
+          <li>¿Cuál es su estado civil?</li>
+          <li>¿Tiene hijos menores a 21 años?</li>
+          <li>¿Cuál es su entretenimiento favorito? (Cine, Alimentos y lugares)</li>
+        </ul>
+        <p>Sr. /Sita. (Nombre / Apellido) platíqueme, ¿a qué se debe la decisión que está tomando?</p>
+      </div>
+    </details>
+
+    <!-- 3. Labor de Retención (1) -->
+    <details>
+      <summary><span class="number">3</span> Labor de Retención&nbsp;(1) – Más Garantía</summary>
+      <div class="content">
+        <p><strong>(revisa herramientas de retenciones)</strong></p>
+        <h3>Características</h3>
+        <p>Identificar si el cliente tiene compras e indicar:</p>
+        <p>Me doy cuenta que realizó compras de artículos que se conectan a la luz o utilizan baterías para su funcionamiento. (Menciona las compras que tiene) me gustaría informarle que PIF otorga un año adicional a estos artículos terminando la garantía que tienen con el fabricante.</p>
+        <h3>Ventajas</h3>
+        <p>Las ventajas de PIF, es no pagar por garantías extendidas por cada artículo adquirido.<br>
+        Si buscamos alargar la vida de nuestros productos, vamos a pagar hasta $700 extras por cada uno de ellos. Con PIF no tiene ningún costo adicional.</p>
+        <ul>
+          <li><strong>Reemplazo:</strong> Menores a $5,000 MXN. Por ejemplo: Sr. veo que usted compró (menciona el producto que compró); si se llega a descomponer terminando la garantía que le dio el fabricante, usted cuenta con la tranquilidad de que se lo van a reponer en menos de cinco días; cero costos.</li>
+          <li><strong>Reparación:</strong> Mayores $5,001 MXN. Sr. veo que usted compró (menciona el artículo que adquirió); si se llega a descomponer terminando la garantía que le dio su fabricante, no tendrá que gastar un solo peso en mandarlo a reparar, ya que PIF lo hace por usted.</li>
+        </ul>
+        <p>Y como es importante prevenir, no solo lo cubriremos hasta que inicie nuestro año de garantía; también <strong>TIENE DERECHO</strong> a un <strong>MANTENIMIENTO PREVENTIVO</strong>.</p>
+
+        <h3>Cierre</h3>
+        <p>Una reparación puede ser más cara que pagar la asistencia; por solo (inversión diaria), protege estos productos adquiridos y también aquellos que tiene planeados comprar en el futuro. Continuaremos protegiendo sus artículos manteniendo su programa <strong>ACTIVO</strong>. ¿De acuerdo?</p>
+
+        <p><strong>RETENCIÓN:</strong> Le brindo el folio que respalda su servicio (número de folio). Y en la página <em>pif.liverpool.com.mx</em> podrá validar términos y condiciones de todas las coberturas.<br>
+        <strong>CANCELACIÓN:</strong> Objeta y continúa con Check Up</p>
+      </div>
+    </details>
+
+    <!-- 4. Labor de Retención (2) -->
+    <details>
+      <summary><span class="number">4</span> Labor de Retención&nbsp;(2) – Check&nbsp;Up</summary>
+      <div class="content">
+        <p><strong>(revisa herramientas de retenciones)</strong></p>
+        <h3>Check Up (básico a UNO)</h3>
+        <p>PIF le ofrece un servicio de Check Up el cual consiste en evaluar el estado general de su salud, válido en diferentes laboratorios como: Chopo, Salud Digna, Laboratorios Best. (Química sanguínea de 6 elementos, examen general de orina e interpretación de resultados).</p>
+        <h3>Check Up (extra a superior)</h3>
+        <p><strong>Mujer &lt; 39 años:</strong> PIF le ofrece un servicio de Check Up el cual consiste en evaluar el estado general de su salud y le brinda un servicio de Papanicolau, válido en diferentes laboratorios como: chopo, salud digna, laboratorios best.
+            (Puedes ofrecer Ultrasonido mamario con prescripción médica).</p>
+        <p><strong>Mujer ≥ 40 años:</strong> PIF le ofrece un servicio de Check Up el cual consiste en evaluar el estado general de su salud y le brinda un servicio de mastografía o ultrasonido mamario.</p>
+        <p><strong>Hombre &lt; 39 años:</strong> PIF le ofrece un servicio de Check UP el cual consiste en evaluar el estado general de su salud, válido en diferentes laboratorios como: chopo, salud digna, laboratorios best.</p>
+        <p><strong>Hombre ≥ 40 años:</strong> PIF le ofrece un servicio de Check Up el cual consiste en evaluar el estado general de su salud y le brinda un servicio de antígeno prostático, válido en diferentes laboratorios como: chopo, salud digna, laboratorios best.</p>
+
+        <h3>Cierre</h3>
+        <p>En este momento escalamos sus datos para que le agenden su cita en Check Up manteniendo el servicio <strong>ACTIVO</strong>. ¿De acuerdo?</p>
+        <p><strong>RETENCIÓN:</strong> Le brindo el folio que respalda su servicio (número de folio). Y en la página <em>pif.liverpool.com.mx</em> podrá validar términos y condiciones de todas las coberturas.<br>
+        <strong>CANCELACIÓN:</strong> Objeta y continúa con Experiencias</p>
+      </div>
+   
+    </details>
+
+    <!-- Experiencias -->
+    <details>
+        <summary><span class="number">★</span> Experiencias PIF &nbsp;<em>(Nuevo beneficio)</em></summary>
+        <div class="content">
+          <p>Su permanencia es importante, por lo tanto, hemos mejorado para USTED, ofreciendo increíbles descuentos de forma <strong>ILIMITADA</strong>. Por ello, <strong>TODOS</strong> los meses puede disfrutar de <strong>EXPERIENCIAS PIF</strong> como boletos de Cine, Donas Krispy Kreme, DQ y KFC.</p>
+          <h3>Ventajas</h3>
+          <ul>
+            <li><strong>Protección Uno, Dos, Básico, Extra, Plus y Pareja:</strong> primer folio 56&nbsp;% de descuento; del segundo en adelante 45&nbsp;%.</li>
+            <li><strong>Protección Superior:</strong> primeros 2 folios 56&nbsp;% de descuento; del tercero en adelante 45&nbsp;%.</li>
+          </ul>
+          <h3>Cierre</h3>
+          <p>Lo transfiero ahora mismo para que utilice sus descuentos y disfrute de las mejores Experiencias manteniendo el servicio <strong>ACTIVO</strong>. ¿De acuerdo?</p>
+          <p><strong>RETENCIÓN:</strong> le brindo el folio que respalda su servicio (número de folio). Y en la página</p> 
+            <strong>CANCELACIÓN:</strong> Objeta y continúa con Dowsell.</p>
+        </div>
+      </details>
+
+      <!-- 5. Labor de Retención (3) --> 
+<details>
+    <summary><span class="number">5</span> Labor de Retención&nbsp;(3) – Dowsell</summary>
+    <div class="content">
+      <p><strong>(revisa herramientas de retenciones)</strong></p>
+  
+      <h3>Dowsell de manera escalonada</h3>
+      <p>
+        Tomando en cuenta que todos los beneficios del programa fueron diseñados
+        pensando en ahorros para usted, vamos a mantener activo PIF en un costo
+        preferencial de <strong>menos de ____</strong> (menciona el costo diario de
+        acuerdo al programa contratado) por día. Este ajuste no quedará en
+        palabras, le brindo el folio que lo respalda; anótelo por favor
+        <strong>_______</strong>.
+      </p>
+  
+      <h3>Cierre</h3>
+      <p>
+        <strong>RETENCIÓN:</strong> Le brindo el folio que respalda su servicio;
+        anótelo por favor (número de folio). Y en la página
+        <em>pif.liverpool.com.mx</em> podrá validar términos y condiciones de todas
+        las coberturas.<br>
+        <strong>CANCELACIÓN:</strong> Lamentamos mucho la decisión; de igual
+        manera queda abierta la invitación por si en un futuro desea contar con
+        este excelente programa. Le brindo el folio que respalda la baja de su
+        servicio; anótelo por favor <strong>_______</strong>.
+      </p>
+    </div>
+  </details>
+
+
+  <!-- 6. Ayuda adicional -->
+<details>
+    <summary><span class="number">6</span> Ayuda adicional</summary>
+    <div class="content">
+      <p>¿Dígame, si hay algo más en lo que yo pueda ayudarle?</p>
+    </div>
+  </details>
+  
+  <!-- 7. Despedida -->
+  <details>
+    <summary><span class="number">7</span> Despedida</summary>
+    <div class="content">
+      <p>
+        Agradecemos su llamada a PIF Liverpool, le atendió (Nombre y Apellido).
+        Que pase un excelente día/tarde/noche.<br>
+        Recuerde que Liverpool es parte de su vida.
+      </p>
+    </div>
+  </details>
+  
+
+
+

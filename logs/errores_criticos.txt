@@ -1,0 +1,594 @@
+2025-09-16 13:34:39 - base_marcarle_retenciones/extracion_atom.py
+ERROR: ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 53, in <module>
+    driver.switch_to.frame(iframe)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\switch_to.py", line 92, in frame
+    self._driver.execute(Command.SWITCH_TO_FRAME, {"id": frame_reference})
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=140.0.7339.128); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6a1ddfc95+79861]
+	GetHandleVerifier [0x0x7ff6a1ddfcf0+79952]
+	(No symbol) [0x0x7ff6a1b5cada]
+	(No symbol) [0x0x7ff6a1b6461a]
+	(No symbol) [0x0x7ff6a1b6770f]
+	(No symbol) [0x0x7ff6a1b677cf]
+	(No symbol) [0x0x7ff6a1bb80c1]
+	(No symbol) [0x0x7ff6a1c0715e]
+	(No symbol) [0x0x7ff6a1bdcada]
+	(No symbol) [0x0x7ff6a1c04f8b]
+	(No symbol) [0x0x7ff6a1bdc8b3]
+	(No symbol) [0x0x7ff6a1ba5272]
+	(No symbol) [0x0x7ff6a1ba6043]
+	GetHandleVerifier [0x0x7ff6a209b9cd+2946349]
+	GetHandleVerifier [0x0x7ff6a2095c4a+2922410]
+	GetHandleVerifier [0x0x7ff6a20b59d7+3052855]
+	GetHandleVerifier [0x0x7ff6a1dfaa7e+189918]
+	GetHandleVerifier [0x0x7ff6a1e02a1f+222591]
+	GetHandleVerifier [0x0x7ff6a1de8ab4+116244]
+	GetHandleVerifier [0x0x7ff6a1de8c69+116681]
+	GetHandleVerifier [0x0x7ff6a1dcf048+11176]
+	BaseThreadInitThunk [0x0x7ff8779be8d7+23]
+	RtlUserThreadStart [0x0x7ff879528d9c+44]
+
+
+--------------------------------------------------------------------------------
+2025-09-18 07:23:14 - base_marcarle_retenciones/query_sql_carga_sheet.py
+ERROR: ❌ ERROR en Consulta SQL y carga Google Sheets: Código 1
+Error: C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\query_sql_carga_sheet.py:56: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  df = pd.read_sql(query, conn)
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x000001B7CAC4CCD0>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 871, in urlopen
+    return self.urlopen(
+           ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<13 lines>...
+        **response_kw,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B7CAC4CCD0>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\transport\requests.py", line 187, in __call__
+    response = self.session.request(
+        method, url, data=body, headers=headers, timeout=timeout, **kwargs
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\requests\adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B7CAC4CCD0>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\query_sql_carga_sheet.py", line 67, in <module>
+    spreadsheet = gc.open_by_key("1UlZpocROH25iQamH9DMgbDIAo77inhTOlsQrKL8DbQw")  # reemplaza con el nombre real
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\client.py", line 168, in open_by_key
+    spreadsheet = Spreadsheet(self.http_client, {"id": key})
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\spreadsheet.py", line 29, in __init__
+    metadata = self.fetch_sheet_metadata()
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\spreadsheet.py", line 230, in fetch_sheet_metadata
+    return self.client.fetch_sheet_metadata(self.id, params=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\http_client.py", line 305, in fetch_sheet_metadata
+    r = self.request("get", url, params=params)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\gspread\http_client.py", line 114, in request
+    response = self.session.request(
+        method=method,
+    ...<6 lines>...
+        timeout=self.timeout,
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\transport\requests.py", line 535, in request
+    self.credentials.before_request(auth_request, method, url, request_headers)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\credentials.py", line 239, in before_request
+    self._blocking_refresh(request)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\credentials.py", line 202, in _blocking_refresh
+    self.refresh(request)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\oauth2\service_account.py", line 448, in refresh
+    access_token, expiry, _ = _client.jwt_grant(
+                              ~~~~~~~~~~~~~~~~~^
+        request, self._token_uri, assertion
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\oauth2\_client.py", line 299, in jwt_grant
+    response_data = _token_endpoint_request(
+        request,
+    ...<5 lines>...
+        },
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\oauth2\_client.py", line 259, in _token_endpoint_request
+    response_status_ok, response_data, retryable_error = _token_endpoint_request_no_throw(
+                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<6 lines>...
+        **kwargs
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\oauth2\_client.py", line 192, in _token_endpoint_request_no_throw
+    response = request(
+        method="POST", url=token_uri, headers=headers_to_use, body=body, **kwargs
+    )
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\google\auth\transport\requests.py", line 194, in __call__
+    raise new_exc from caught_exc
+google.auth.exceptions.TransportError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B7CAC4CCD0>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+--------------------------------------------------------------------------------
+2025-09-19 07:20:09 - base_marcarle_retenciones/extracion_atom.py
+ERROR: ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 25, in <module>
+    driver.get("https://app.atomchat.io/dashboard/audit-lite")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=140.0.7339.129)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6136230f5+79493]
+	GetHandleVerifier [0x0x7ff613623150+79584]
+	(No symbol) [0x0x7ff6133a01ba]
+	(No symbol) [0x0x7ff61339cec1]
+	(No symbol) [0x0x7ff61338da29]
+	(No symbol) [0x0x7ff61338f801]
+	(No symbol) [0x0x7ff61338dd46]
+	(No symbol) [0x0x7ff61338d797]
+	(No symbol) [0x0x7ff61338d45b]
+	(No symbol) [0x0x7ff61338afcc]
+	(No symbol) [0x0x7ff61338b85c]
+	(No symbol) [0x0x7ff6133a428a]
+	(No symbol) [0x0x7ff61344997e]
+	(No symbol) [0x0x7ff61342070a]
+	(No symbol) [0x0x7ff613448b8b]
+	(No symbol) [0x0x7ff6134204e3]
+	(No symbol) [0x0x7ff6133e8e92]
+	(No symbol) [0x0x7ff6133e9c63]
+	GetHandleVerifier [0x0x7ff6138e0dbd+2954061]
+	GetHandleVerifier [0x0x7ff6138db02a+2930106]
+	GetHandleVerifier [0x0x7ff6138fb357+3061991]
+	GetHandleVerifier [0x0x7ff61363d60e+187294]
+	GetHandleVerifier [0x0x7ff61364557f+219919]
+	GetHandleVerifier [0x0x7ff61362c294+116772]
+	GetHandleVerifier [0x0x7ff61362c449+117209]
+	GetHandleVerifier [0x0x7ff613612618+11176]
+	BaseThreadInitThunk [0x0x7fffc0d1e8d7+23]
+	RtlUserThreadStart [0x0x7fffc1a48d9c+44]
+
+
+--------------------------------------------------------------------------------
+2025-09-19 08:09:24 - base_marcarle_retenciones/extracion_atom.py
+ERROR: ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 80, in <module>
+    driver.switch_to.frame(iframe)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\switch_to.py", line 92, in frame
+    self._driver.execute(Command.SWITCH_TO_FRAME, {"id": frame_reference})
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=140.0.7339.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6136230f5+79493]
+	GetHandleVerifier [0x0x7ff613623150+79584]
+	(No symbol) [0x0x7ff6133a01ba]
+	(No symbol) [0x0x7ff6133a7cfe]
+	(No symbol) [0x0x7ff6133aadef]
+	(No symbol) [0x0x7ff6133aaeaf]
+	(No symbol) [0x0x7ff6133fbcd1]
+	(No symbol) [0x0x7ff61344ad6e]
+	(No symbol) [0x0x7ff61342070a]
+	(No symbol) [0x0x7ff613448b8b]
+	(No symbol) [0x0x7ff6134204e3]
+	(No symbol) [0x0x7ff6133e8e92]
+	(No symbol) [0x0x7ff6133e9c63]
+	GetHandleVerifier [0x0x7ff6138e0dbd+2954061]
+	GetHandleVerifier [0x0x7ff6138db02a+2930106]
+	GetHandleVerifier [0x0x7ff6138fb357+3061991]
+	GetHandleVerifier [0x0x7ff61363d60e+187294]
+	GetHandleVerifier [0x0x7ff61364557f+219919]
+	GetHandleVerifier [0x0x7ff61362c294+116772]
+	GetHandleVerifier [0x0x7ff61362c449+117209]
+	GetHandleVerifier [0x0x7ff613612618+11176]
+	BaseThreadInitThunk [0x0x7fffc0d1e8d7+23]
+	RtlUserThreadStart [0x0x7fffc1a48d9c+44]
+
+
+--------------------------------------------------------------------------------
+2025-09-19 08:11:14 - base_marcarle_retenciones/extracion_atom.py
+ERROR: ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 80, in <module>
+    driver.switch_to.frame(iframe)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\switch_to.py", line 92, in frame
+    self._driver.execute(Command.SWITCH_TO_FRAME, {"id": frame_reference})
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=140.0.7339.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6136230f5+79493]
+	GetHandleVerifier [0x0x7ff613623150+79584]
+	(No symbol) [0x0x7ff6133a01ba]
+	(No symbol) [0x0x7ff6133a7cfe]
+	(No symbol) [0x0x7ff6133aadef]
+	(No symbol) [0x0x7ff6133aaeaf]
+	(No symbol) [0x0x7ff6133fbcd1]
+	(No symbol) [0x0x7ff61344ad6e]
+	(No symbol) [0x0x7ff61342070a]
+	(No symbol) [0x0x7ff613448b8b]
+	(No symbol) [0x0x7ff6134204e3]
+	(No symbol) [0x0x7ff6133e8e92]
+	(No symbol) [0x0x7ff6133e9c63]
+	GetHandleVerifier [0x0x7ff6138e0dbd+2954061]
+	GetHandleVerifier [0x0x7ff6138db02a+2930106]
+	GetHandleVerifier [0x0x7ff6138fb357+3061991]
+	GetHandleVerifier [0x0x7ff61363d60e+187294]
+	GetHandleVerifier [0x0x7ff61364557f+219919]
+	GetHandleVerifier [0x0x7ff61362c294+116772]
+	GetHandleVerifier [0x0x7ff61362c449+117209]
+	GetHandleVerifier [0x0x7ff613612618+11176]
+	BaseThreadInitThunk [0x0x7fffc0d1e8d7+23]
+	RtlUserThreadStart [0x0x7fffc1a48d9c+44]
+
+
+--------------------------------------------------------------------------------
+2025-09-19 08:24:48 - base_marcarle_retenciones/extracion_atom.py
+ERROR: ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 80, in <module>
+    driver.switch_to.frame(iframe)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\switch_to.py", line 92, in frame
+    self._driver.execute(Command.SWITCH_TO_FRAME, {"id": frame_reference})
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=140.0.7339.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6136230f5+79493]
+	GetHandleVerifier [0x0x7ff613623150+79584]
+	(No symbol) [0x0x7ff6133a01ba]
+	(No symbol) [0x0x7ff6133a7cfe]
+	(No symbol) [0x0x7ff6133aadef]
+	(No symbol) [0x0x7ff6133aaeaf]
+	(No symbol) [0x0x7ff6133fbcd1]
+	(No symbol) [0x0x7ff61344ad6e]
+	(No symbol) [0x0x7ff61342070a]
+	(No symbol) [0x0x7ff613448b8b]
+	(No symbol) [0x0x7ff6134204e3]
+	(No symbol) [0x0x7ff6133e8e92]
+	(No symbol) [0x0x7ff6133e9c63]
+	GetHandleVerifier [0x0x7ff6138e0dbd+2954061]
+	GetHandleVerifier [0x0x7ff6138db02a+2930106]
+	GetHandleVerifier [0x0x7ff6138fb357+3061991]
+	GetHandleVerifier [0x0x7ff61363d60e+187294]
+	GetHandleVerifier [0x0x7ff61364557f+219919]
+	GetHandleVerifier [0x0x7ff61362c294+116772]
+	GetHandleVerifier [0x0x7ff61362c449+117209]
+	GetHandleVerifier [0x0x7ff613612618+11176]
+	BaseThreadInitThunk [0x0x7fffc0d1e8d7+23]
+	RtlUserThreadStart [0x0x7fffc1a48d9c+44]
+
+
+--------------------------------------------------------------------------------
+2025-09-20 08:27:17 - base_marcarle_retenciones/extracion_atom.py
+ERROR: ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 29, in <module>
+    email_input = wait.until(EC.presence_of_element_located((By.XPATH, '//input[@formcontrolname="email"]')))
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 129, in until
+    value = method(self._driver)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 104, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=140.0.7339.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7fee030f5+79493]
+	GetHandleVerifier [0x0x7ff7fee03150+79584]
+	(No symbol) [0x0x7ff7feb801ba]
+	(No symbol) [0x0x7ff7feb6c085]
+	(No symbol) [0x0x7ff7feb912ca]
+	(No symbol) [0x0x7ff7fec07f76]
+	(No symbol) [0x0x7ff7fec284c2]
+	(No symbol) [0x0x7ff7fec004e3]
+	(No symbol) [0x0x7ff7febc8e92]
+	(No symbol) [0x0x7ff7febc9c63]
+	GetHandleVerifier [0x0x7ff7ff0c0dbd+2954061]
+	GetHandleVerifier [0x0x7ff7ff0bb02a+2930106]
+	GetHandleVerifier [0x0x7ff7ff0db357+3061991]
+	GetHandleVerifier [0x0x7ff7fee1d60e+187294]
+	GetHandleVerifier [0x0x7ff7fee2557f+219919]
+	GetHandleVerifier [0x0x7ff7fee0c294+116772]
+	GetHandleVerifier [0x0x7ff7fee0c449+117209]
+	GetHandleVerifier [0x0x7ff7fedf2618+11176]
+	BaseThreadInitThunk [0x0x7fffc0d1e8d7+23]
+	RtlUserThreadStart [0x0x7fffc1a48d9c+44]
+
+
+--------------------------------------------------------------------------------
+2025-09-21 07:20:53 - base_marcarle_retenciones/extracion_atom.py
+ERROR: ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 80, in <module>
+    driver.switch_to.frame(iframe)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\switch_to.py", line 92, in frame
+    self._driver.execute(Command.SWITCH_TO_FRAME, {"id": frame_reference})
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=140.0.7339.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7fee030f5+79493]
+	GetHandleVerifier [0x0x7ff7fee03150+79584]
+	(No symbol) [0x0x7ff7feb801ba]
+	(No symbol) [0x0x7ff7feb87cfe]
+	(No symbol) [0x0x7ff7feb8adef]
+	(No symbol) [0x0x7ff7feb8aeaf]
+	(No symbol) [0x0x7ff7febdbcd1]
+	(No symbol) [0x0x7ff7fec2ad6e]
+	(No symbol) [0x0x7ff7fec0070a]
+	(No symbol) [0x0x7ff7fec28b8b]
+	(No symbol) [0x0x7ff7fec004e3]
+	(No symbol) [0x0x7ff7febc8e92]
+	(No symbol) [0x0x7ff7febc9c63]
+	GetHandleVerifier [0x0x7ff7ff0c0dbd+2954061]
+	GetHandleVerifier [0x0x7ff7ff0bb02a+2930106]
+	GetHandleVerifier [0x0x7ff7ff0db357+3061991]
+	GetHandleVerifier [0x0x7ff7fee1d60e+187294]
+	GetHandleVerifier [0x0x7ff7fee2557f+219919]
+	GetHandleVerifier [0x0x7ff7fee0c294+116772]
+	GetHandleVerifier [0x0x7ff7fee0c449+117209]
+	GetHandleVerifier [0x0x7ff7fedf2618+11176]
+	BaseThreadInitThunk [0x0x7fffc0d1e8d7+23]
+	RtlUserThreadStart [0x0x7fffc1a48d9c+44]
+
+
+--------------------------------------------------------------------------------
+2025-09-23 07:20:02 - base_marcarle_retenciones/atom_json_pagina.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\atom_json_pagina.py", line 230, in <module>
+    f for f in os.listdir(INPUT_DIR)
+               ~~~~~~~~~~^^^^^^^^^^^
+FileNotFoundError: [WinError 3] El sistema no puede encontrar la ruta especificada: 'C:\\Users\\Promass\\Documents\\HILARIO\\proyecto_etl\\input'
+
+--------------------------------------------------------------------------------
+2025-09-25 07:20:02 - base_marcarle_retenciones/atom_json_pagina.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\atom_json_pagina.py", line 234, in <module>
+    print("\u274c No se encontraron archivos .csv/.json que coincidan.")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+--------------------------------------------------------------------------------
+2025-09-26 07:20:02 - base_marcarle_retenciones/atom_json_pagina.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\atom_json_pagina.py", line 234, in <module>
+    print("\u274c No se encontraron archivos .csv/.json que coincidan.")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+--------------------------------------------------------------------------------
+2025-09-29 07:20:05 - base_marcarle_retenciones/atom_json_pagina.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\atom_json_pagina.py", line 234, in <module>
+    print("\u274c No se encontraron archivos .csv/.json que coincidan.")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+--------------------------------------------------------------------------------
+2025-09-29 15:53:51 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-09-29 15:59:47 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-09-29 16:05:39 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-10-01 07:20:45 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-10-04 07:20:30 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-10-05 07:20:46 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-10-06 07:20:31 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-10-07 07:20:40 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-10-08 22:17:05 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+--------------------------------------------------------------------------------
+2025-10-08 22:29:42 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 140, in <module>
+    cargar_archivo(latest)
+    ~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 108, in cargar_archivo
+    print(f"\U0001f4c2 Leyendo {path} ")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4c2' in position 0: character maps to <undefined>
+
+--------------------------------------------------------------------------------
+2025-10-08 22:35:17 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 140, in <module>
+    cargar_archivo(latest)
+    ~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 122, in cargar_archivo
+    insert_dataframe(cursor, table_name, df)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\emergencias\insumo_jhoan_atom.py", line 104, in insert_dataframe
+    print(f"\u2705 Insertadas {min(start+batch, total)}/{total}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+Output: Leyendo archivo: C:\Users\Promass\Documents\HILARIO\proyecto_etl\input\promass_out_20251007_000000000000.csv
+
+--------------------------------------------------------------------------------
+2025-10-08 23:00:39 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ⏰ TIMEOUT: Carga JSON a SQL Server excedió 10 minutos
+--------------------------------------------------------------------------------
+2025-10-12 07:30:35 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ⏰ TIMEOUT: Carga JSON a SQL Server excedió 10 minutos
+--------------------------------------------------------------------------------
+2025-10-13 07:30:29 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ⏰ TIMEOUT: Carga JSON a SQL Server excedió 10 minutos
+--------------------------------------------------------------------------------
+2025-10-14 07:30:36 - base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py
+ERROR: ⏰ TIMEOUT: Carga JSON a SQL Server excedió 10 minutos
+--------------------------------------------------------------------------------

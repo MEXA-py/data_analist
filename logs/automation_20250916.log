@@ -1,0 +1,152 @@
+2025-09-16 13:21:47,058 - INFO - ============================================================
+2025-09-16 13:21:47,059 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-16 13:21:47,061 - INFO - 📅 Fecha/Hora inicio: 2025-09-16 13:21:47
+2025-09-16 13:21:47,061 - INFO - ============================================================
+2025-09-16 13:21:47,062 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-16 13:21:47,062 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-16 13:23:02,556 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-09-16 13:23:02,557 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-16 13:23:12,558 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-09-16 13:23:12,559 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-09-16 13:23:19,959 - ERROR - ❌ ERROR en Carga JSON a SQL Server: Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\atom_json_pagina.py", line 238, in <module>
+    cargar_archivo(latest)
+    ~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\atom_json_pagina.py", line 208, in cargar_archivo
+    df = read_file(path)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\atom_json_pagina.py", line 119, in read_file
+    df = sanitize_columns(df)
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\atom_json_pagina.py", line 61, in sanitize_columns
+    print(f"   - {orig}  \u2192  {new}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 27: character maps to <undefined>
+
+2025-09-16 13:23:19,968 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-09-16 13:23:19,968 - INFO - ============================================================
+2025-09-16 13:23:19,969 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-16 13:23:19,969 - INFO - 📅 Hora fin: 2025-09-16 13:23:19
+2025-09-16 13:23:19,970 - INFO - ⏱️ Duración total: 0:01:32.910689
+2025-09-16 13:23:19,970 - INFO - ✅ Scripts exitosos: 1/4
+2025-09-16 13:23:19,971 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES
+2025-09-16 13:28:04,907 - INFO - ============================================================
+2025-09-16 13:28:04,908 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-16 13:28:04,909 - INFO - 📅 Fecha/Hora inicio: 2025-09-16 13:28:04
+2025-09-16 13:28:04,909 - INFO - ============================================================
+2025-09-16 13:28:04,909 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-16 13:28:04,909 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-16 13:29:16,920 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-09-16 13:29:16,922 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-16 13:29:26,924 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-09-16 13:29:26,924 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-09-16 13:29:46,892 - INFO - ✅ Completado exitosamente: Carga JSON a SQL Server
+2025-09-16 13:29:46,893 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-16 13:29:56,894 - INFO - 📋 Paso 3/4: Consulta SQL y carga Google Sheets
+2025-09-16 13:29:56,894 - INFO - 🚀 Iniciando: Consulta SQL y carga Google Sheets
+2025-09-16 13:30:18,223 - INFO - Output de base_marcarle_retenciones/query_sql_carga_sheet.py:
+Datos completos subidos a hoja bdd.
+
+2025-09-16 13:30:18,223 - INFO - ✅ Completado exitosamente: Consulta SQL y carga Google Sheets
+2025-09-16 13:30:18,224 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-16 13:30:28,225 - INFO - 📋 Paso 4/4: Envío de correo de resumen
+2025-09-16 13:30:28,225 - INFO - 🚀 Iniciando: Envío de correo de resumen
+2025-09-16 13:30:29,709 - INFO - Output de base_marcarle_retenciones/correo_retencion.py:
+Correo enviado correctamente.
+
+2025-09-16 13:30:29,710 - INFO - ✅ Completado exitosamente: Envío de correo de resumen
+2025-09-16 13:30:29,711 - INFO - ⏱️ Esperando 5 segundos antes del siguiente paso...
+2025-09-16 13:30:34,712 - INFO - ============================================================
+2025-09-16 13:30:34,716 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-16 13:30:34,718 - INFO - 📅 Hora fin: 2025-09-16 13:30:34
+2025-09-16 13:30:34,719 - INFO - ⏱️ Duración total: 0:02:29.804559
+2025-09-16 13:30:34,720 - INFO - ✅ Scripts exitosos: 4/4
+2025-09-16 13:30:34,720 - INFO - 🎉 PROCESO COMPLETADO EXITOSAMENTE
+2025-09-16 13:33:49,228 - INFO - ============================================================
+2025-09-16 13:33:49,228 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-16 13:33:49,229 - INFO - 📅 Fecha/Hora inicio: 2025-09-16 13:33:49
+2025-09-16 13:33:49,229 - INFO - ============================================================
+2025-09-16 13:33:49,229 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-16 13:33:49,229 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-16 13:34:39,170 - ERROR - ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 53, in <module>
+    driver.switch_to.frame(iframe)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\switch_to.py", line 92, in frame
+    self._driver.execute(Command.SWITCH_TO_FRAME, {"id": frame_reference})
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=140.0.7339.128); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6a1ddfc95+79861]
+	GetHandleVerifier [0x0x7ff6a1ddfcf0+79952]
+	(No symbol) [0x0x7ff6a1b5cada]
+	(No symbol) [0x0x7ff6a1b6461a]
+	(No symbol) [0x0x7ff6a1b6770f]
+	(No symbol) [0x0x7ff6a1b677cf]
+	(No symbol) [0x0x7ff6a1bb80c1]
+	(No symbol) [0x0x7ff6a1c0715e]
+	(No symbol) [0x0x7ff6a1bdcada]
+	(No symbol) [0x0x7ff6a1c04f8b]
+	(No symbol) [0x0x7ff6a1bdc8b3]
+	(No symbol) [0x0x7ff6a1ba5272]
+	(No symbol) [0x0x7ff6a1ba6043]
+	GetHandleVerifier [0x0x7ff6a209b9cd+2946349]
+	GetHandleVerifier [0x0x7ff6a2095c4a+2922410]
+	GetHandleVerifier [0x0x7ff6a20b59d7+3052855]
+	GetHandleVerifier [0x0x7ff6a1dfaa7e+189918]
+	GetHandleVerifier [0x0x7ff6a1e02a1f+222591]
+	GetHandleVerifier [0x0x7ff6a1de8ab4+116244]
+	GetHandleVerifier [0x0x7ff6a1de8c69+116681]
+	GetHandleVerifier [0x0x7ff6a1dcf048+11176]
+	BaseThreadInitThunk [0x0x7ff8779be8d7+23]
+	RtlUserThreadStart [0x0x7ff879528d9c+44]
+
+
+2025-09-16 13:34:39,172 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-09-16 13:34:39,172 - INFO - ============================================================
+2025-09-16 13:34:39,172 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-16 13:34:39,173 - INFO - 📅 Hora fin: 2025-09-16 13:34:39
+2025-09-16 13:34:39,173 - INFO - ⏱️ Duración total: 0:00:49.944424
+2025-09-16 13:34:39,173 - INFO - ✅ Scripts exitosos: 0/4
+2025-09-16 13:34:39,173 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES
+2025-09-16 13:45:47,907 - INFO - ============================================================
+2025-09-16 13:45:47,908 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-16 13:45:47,908 - INFO - 📅 Fecha/Hora inicio: 2025-09-16 13:45:47
+2025-09-16 13:45:47,908 - INFO - ============================================================
+2025-09-16 13:45:47,909 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-16 13:45:47,909 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-16 13:46:59,019 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-09-16 13:46:59,025 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-16 13:47:09,026 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-09-16 13:47:09,028 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-09-16 13:47:26,798 - INFO - ✅ Completado exitosamente: Carga JSON a SQL Server
+2025-09-16 13:47:26,799 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-16 13:47:36,801 - INFO - 📋 Paso 3/4: Consulta SQL y carga Google Sheets
+2025-09-16 13:47:36,802 - INFO - 🚀 Iniciando: Consulta SQL y carga Google Sheets
+2025-09-16 13:47:58,097 - INFO - Output de base_marcarle_retenciones/query_sql_carga_sheet.py:
+Datos completos subidos a hoja bdd.
+
+2025-09-16 13:47:58,097 - INFO - ✅ Completado exitosamente: Consulta SQL y carga Google Sheets
+2025-09-16 13:47:58,098 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-16 13:48:08,099 - INFO - 📋 Paso 4/4: Envío de correo de resumen
+2025-09-16 13:48:08,100 - INFO - 🚀 Iniciando: Envío de correo de resumen
+2025-09-16 13:48:09,356 - INFO - Output de base_marcarle_retenciones/correo_retencion.py:
+Correo enviado correctamente.
+
+2025-09-16 13:48:09,356 - INFO - ✅ Completado exitosamente: Envío de correo de resumen
+2025-09-16 13:48:09,357 - INFO - ⏱️ Esperando 5 segundos antes del siguiente paso...
+2025-09-16 13:48:14,358 - INFO - ============================================================
+2025-09-16 13:48:14,358 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-16 13:48:14,360 - INFO - 📅 Hora fin: 2025-09-16 13:48:14
+2025-09-16 13:48:14,360 - INFO - ⏱️ Duración total: 0:02:26.450677
+2025-09-16 13:48:14,360 - INFO - ✅ Scripts exitosos: 4/4
+2025-09-16 13:48:14,361 - INFO - 🎉 PROCESO COMPLETADO EXITOSAMENTE

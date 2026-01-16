@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RH</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <h2>Recursos Humanos</h2>
+  <button id="btnExcel">Descargar Excel de solicitudes</button>
+
+  <table id="tblHC" border="1"></table>
+
+  <script type="module">
+    import { apiFetch } from "./js/api.js";
+    /* Carga plantilla completa */
+    (async () => {
+      const hc = await apiFetch("/plantilla-hc");
+      const thead = `<tr>${Object.keys(hc[0])
+        .map((k) => `<th>${k}</th>`)
+        .join("")}</tr>`;
+      tblHC.insertAdjacentHTML("beforeend", thead);
+      hc.forEach((r) =>
+        tblHC.insertAdjacentHTML(
+          "beforeend",
+          `<tr>${Object.values(r)
+            .map((v) => `<td>${v ?? ""}</td>`)
+            .join("")}</tr>`
+        )
+      );
+    })();
+
+    /* Descarga Excel */
+    btnExcel.onclick = () => {
+      const token = localStorage.getItem("token");
+      window.location.href = `${API_URL}/solicitudes/export?token=${token}`;
+    };
+  </script>
+</body>
+</html>

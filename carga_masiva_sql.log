@@ -1,0 +1,842 @@
+2025-09-17 13:27:11,053 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-17 13:27:11,054 - INFO - 🔍 Analizando muestra de datos...
+2025-09-17 13:27:11,081 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-17 13:27:11,081 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-17 13:28:39,229 - INFO - ✅ Carga completada: 275084 registros insertados exitosamente
+2025-09-17 13:28:39,279 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-17 16:37:42,300 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-17 16:37:42,300 - INFO - 🔍 Analizando muestra de datos...
+2025-09-17 16:37:42,328 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-17 16:37:42,328 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-17 16:40:44,156 - INFO - ✅ Carga completada: 301743 registros insertados exitosamente
+2025-09-17 16:40:44,158 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-19 12:33:27,327 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-19 12:33:27,327 - INFO - 🔍 Analizando muestra de datos...
+2025-09-19 12:33:27,356 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-19 12:33:27,356 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-19 12:43:12,232 - INFO - ✅ Carga completada: 728842 registros insertados exitosamente
+2025-09-19 12:43:12,281 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-22 12:09:22,893 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-22 12:09:22,894 - INFO - 🔍 Analizando muestra de datos...
+2025-09-22 12:09:22,924 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-22 12:09:22,924 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-22 12:22:47,488 - INFO - ✅ Carga completada: 917622 registros insertados exitosamente
+2025-09-22 12:22:47,519 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-23 11:21:17,896 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-23 11:21:17,897 - INFO - 🔍 Analizando muestra de datos...
+2025-09-23 11:21:17,925 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-23 11:21:17,925 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-23 11:26:29,831 - INFO - ✅ Carga completada: 364112 registros insertados exitosamente
+2025-09-23 11:26:29,900 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-24 09:56:42,221 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-24 09:56:42,221 - INFO - 🔍 Analizando muestra de datos...
+2025-09-24 09:56:42,249 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-24 09:56:42,249 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-24 10:02:10,034 - INFO - ✅ Carga completada: 365270 registros insertados exitosamente
+2025-09-24 10:02:10,113 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-25 09:19:13,146 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-25 09:19:13,147 - INFO - 🔍 Analizando muestra de datos...
+2025-09-25 09:19:13,175 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-25 09:19:13,176 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-25 09:21:22,367 - INFO - ✅ Carga completada: 328137 registros insertados exitosamente
+2025-09-25 09:21:22,397 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-29 10:09:00,401 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-29 10:09:00,402 - INFO - 🔍 Analizando muestra de datos...
+2025-09-29 10:09:00,445 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-29 10:09:00,445 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-29 10:17:43,913 - INFO - ✅ Carga completada: 831272 registros insertados exitosamente
+2025-09-29 10:17:43,949 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-29 12:46:52,037 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-29 12:46:52,037 - INFO - 🔍 Analizando muestra de datos...
+2025-09-29 12:46:52,066 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-29 12:46:52,067 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-29 12:48:44,111 - INFO - ✅ Carga completada: 310813 registros insertados exitosamente
+2025-09-29 12:48:44,117 - INFO - 🎉 Proceso finalizado exitosamente
+2025-09-30 12:00:53,955 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-09-30 12:00:53,955 - INFO - 🔍 Analizando muestra de datos...
+2025-09-30 12:00:53,980 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-09-30 12:00:53,980 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-09-30 12:05:20,372 - INFO - ✅ Carga completada: 345812 registros insertados exitosamente
+2025-09-30 12:05:20,421 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-01 11:10:51,179 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-01 11:10:51,180 - INFO - 🔍 Analizando muestra de datos...
+2025-10-01 11:10:51,180 - ERROR - ❌ Error crítico: [Errno 2] No such file or directory: 'Studio Flow Execution Report 2025-10-01T0857.json_label'
+2025-10-01 11:11:21,779 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-01 11:11:21,779 - INFO - 🔍 Analizando muestra de datos...
+2025-10-01 11:11:21,817 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-01 11:11:21,817 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-01 11:13:42,938 - INFO - ✅ Carga completada: 389226 registros insertados exitosamente
+2025-10-01 11:13:43,019 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-02 13:18:21,116 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-02 13:18:21,116 - INFO - 🔍 Analizando muestra de datos...
+2025-10-02 13:18:21,145 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-02 13:18:21,145 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-02 13:19:57,515 - INFO - ✅ Carga completada: 312175 registros insertados exitosamente
+2025-10-02 13:19:57,523 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-03 09:53:43,376 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-03 09:53:43,377 - INFO - 🔍 Analizando muestra de datos...
+2025-10-03 09:53:43,401 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-03 09:53:43,402 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-03 09:55:06,489 - INFO - ✅ Carga completada: 304777 registros insertados exitosamente
+2025-10-03 09:55:06,492 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-06 13:08:47,770 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-06 13:08:47,771 - INFO - 🔍 Analizando muestra de datos...
+2025-10-06 13:08:47,800 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-06 13:08:47,800 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-06 13:09:57,974 - ERROR - Intento 1 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-06 13:09:59,368 - ERROR - Intento 2 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-06 13:10:00,556 - ERROR - Intento 3 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-06 13:13:35,301 - ERROR - ❌ Error persistente al insertar lote: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-06 13:13:35,301 - ERROR - ⚠️ Registros problemáticos en este lote: 1
+2025-10-06 13:18:29,832 - ERROR - Intento 1 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-06 13:18:32,076 - ERROR - Intento 2 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-06 13:18:34,458 - ERROR - Intento 3 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-06 13:22:25,470 - ERROR - ❌ Error persistente al insertar lote: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-06 13:22:25,470 - ERROR - ⚠️ Registros problemáticos en este lote: 1
+2025-10-06 13:22:40,536 - INFO - ✅ Carga completada: 845385 registros insertados exitosamente
+2025-10-06 13:22:40,536 - WARNING - ⚠️ 2 registros con problemas
+2025-10-06 13:22:40,554 - INFO - 📄 Lista de registros problemáticos guardada en 'registros_problematicos.csv'
+2025-10-06 13:22:40,591 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-07 12:04:54,818 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-07 12:04:54,820 - INFO - 🔍 Analizando muestra de datos...
+2025-10-07 12:04:54,873 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-07 12:04:54,873 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-07 12:09:52,532 - INFO - ✅ Carga completada: 353722 registros insertados exitosamente
+2025-10-07 12:09:52,597 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-08 10:12:38,133 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-08 10:12:38,133 - INFO - 🔍 Analizando muestra de datos...
+2025-10-08 10:12:38,162 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-08 10:12:38,163 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-08 10:16:59,224 - INFO - ✅ Carga completada: 325870 registros insertados exitosamente
+2025-10-08 10:16:59,255 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-10 14:04:00,211 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-10 14:04:00,212 - INFO - 🔍 Analizando muestra de datos...
+2025-10-10 14:04:00,240 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-10 14:04:00,241 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-10 14:07:47,324 - INFO - ✅ Carga completada: 307218 registros insertados exitosamente
+2025-10-10 14:07:47,329 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-10 14:16:11,426 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-10 14:16:11,427 - INFO - 🔍 Analizando muestra de datos...
+2025-10-10 14:16:11,455 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-10 14:16:11,456 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-10 14:18:07,566 - INFO - ✅ Carga completada: 326910 registros insertados exitosamente
+2025-10-10 14:18:07,597 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-13 10:33:32,756 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-13 10:33:32,757 - INFO - 🔍 Analizando muestra de datos...
+2025-10-13 10:33:32,784 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-13 10:33:32,785 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-13 10:39:30,697 - INFO - ✅ Carga completada: 803785 registros insertados exitosamente
+2025-10-13 10:39:30,703 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-14 11:12:45,398 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-14 11:12:45,398 - INFO - 🔍 Analizando muestra de datos...
+2025-10-14 11:12:45,430 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-14 11:12:45,431 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-14 11:12:55,997 - INFO - ✅ Carga completada: 22128 registros insertados exitosamente
+2025-10-14 11:12:56,015 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-14 13:03:16,920 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-14 13:03:16,921 - INFO - 🔍 Analizando muestra de datos...
+2025-10-14 13:03:16,952 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-14 13:03:16,952 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-14 13:05:01,817 - INFO - ✅ Carga completada: 343980 registros insertados exitosamente
+2025-10-14 13:05:01,849 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-15 13:00:29,898 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-15 13:00:29,899 - INFO - 🔍 Analizando muestra de datos...
+2025-10-15 13:00:29,925 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-15 13:00:29,925 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-15 13:02:33,020 - INFO - ✅ Carga completada: 348265 registros insertados exitosamente
+2025-10-15 13:02:33,062 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-17 12:17:12,449 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-17 12:17:12,450 - INFO - 🔍 Analizando muestra de datos...
+2025-10-17 12:17:12,475 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-17 12:17:12,476 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-17 12:18:26,290 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:18:27,333 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:18:28,488 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:27:12,127 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:27:12,128 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-10-17 12:28:30,566 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:28:31,747 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:28:33,115 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:38:19,999 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:38:19,999 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-10-17 12:39:40,187 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:39:41,679 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:39:43,353 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:43:13,979 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:43:13,981 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-10-17 12:44:25,242 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:44:26,436 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:44:27,616 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:48:47,854 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-17 12:48:47,855 - ERROR - ⚠️ Registros problemáticos en este lote: 1
+2025-10-17 12:48:47,923 - INFO - ✅ Carga completada: 391091 registros insertados exitosamente
+2025-10-17 12:48:47,924 - WARNING - ⚠️ 8 registros con problemas
+2025-10-17 12:48:47,945 - INFO - 📄 Lista de registros problemáticos guardada en 'registros_problematicos.csv'
+2025-10-17 12:48:48,040 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-17 12:57:56,418 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-17 12:57:56,419 - INFO - 🔍 Analizando muestra de datos...
+2025-10-17 12:57:56,445 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-17 12:57:56,445 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-17 13:00:44,438 - INFO - ✅ Carga completada: 355181 registros insertados exitosamente
+2025-10-17 13:00:44,476 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-20 14:23:43,032 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-20 14:23:43,033 - INFO - 🔍 Analizando muestra de datos...
+2025-10-20 14:23:43,097 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-20 14:23:43,098 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-20 14:24:13,979 - ERROR - Intento 1 de 3 fallido: ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not allocate space for object 'dbo.wfm_studio_flow_execution_report_2' in database 'wfm_ivr' because the 'PRIMARY' filegroup is full. Create disk space by deleting unneeded files, dropping objects in the filegroup, adding additional files to the filegroup, or setting autogrowth on for existing files in the filegroup. (1105) (SQLExecute)")
+2025-10-20 14:24:15,581 - ERROR - Intento 2 de 3 fallido: ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not allocate space for object 'dbo.wfm_studio_flow_execution_report_2' in database 'wfm_ivr' because the 'PRIMARY' filegroup is full. Create disk space by deleting unneeded files, dropping objects in the filegroup, adding additional files to the filegroup, or setting autogrowth on for existing files in the filegroup. (1105) (SQLExecute)")
+2025-10-20 14:24:17,225 - ERROR - Intento 3 de 3 fallido: ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Could not allocate space for object 'dbo.wfm_studio_flow_execution_report_2' in database 'wfm_ivr' because the 'PRIMARY' filegroup is full. Create disk space by deleting unneeded files, dropping objects in the filegroup, adding additional files to the filegroup, or setting autogrowth on for existing files in the filegroup. (1105) (SQLExecute)")
+2025-10-20 14:36:42,767 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-20 14:36:42,767 - INFO - 🔍 Analizando muestra de datos...
+2025-10-20 14:36:42,816 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-20 14:36:42,817 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-20 14:38:06,766 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:38:07,542 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:38:08,202 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:43:40,537 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:43:40,538 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-10-20 14:44:32,094 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:44:33,012 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:44:34,042 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:50:09,379 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:50:09,380 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-10-20 14:51:30,273 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:51:31,320 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:51:32,351 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:55:35,874 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:55:35,875 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-10-20 14:56:09,969 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:56:10,585 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 14:56:11,339 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:01:41,726 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:01:41,726 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-10-20 15:03:18,141 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:03:19,891 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:03:21,671 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:08:47,491 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:08:47,492 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-10-20 15:09:26,130 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:09:26,844 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:09:27,720 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:14:57,883 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:14:57,884 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-10-20 15:15:42,849 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:15:43,596 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:15:44,335 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:21:44,600 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:21:44,601 - ERROR - ⚠️ Registros problemáticos en este lote: 8
+2025-10-20 15:23:02,863 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:23:04,018 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:23:05,267 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:27:55,585 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:27:55,585 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-10-20 15:28:16,626 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:28:17,040 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:28:17,465 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:30:09,872 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-20 15:30:09,872 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-10-20 15:30:09,894 - INFO - ✅ Carga completada: 936810 registros insertados exitosamente
+2025-10-20 15:30:09,894 - WARNING - ⚠️ 32 registros con problemas
+2025-10-20 15:30:09,930 - INFO - 📄 Lista de registros problemáticos guardada en 'registros_problematicos.csv'
+2025-10-20 15:30:09,961 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-21 17:25:55,585 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-21 17:25:55,585 - INFO - 🔍 Analizando muestra de datos...
+2025-10-21 17:25:55,636 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-21 17:25:55,636 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-21 17:26:59,141 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:26:59,720 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:27:00,408 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:31:24,308 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:31:24,308 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-10-21 17:32:01,398 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:32:02,130 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:32:02,884 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:39:06,906 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:39:06,907 - ERROR - ⚠️ Registros problemáticos en este lote: 1
+2025-10-21 17:39:54,483 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:39:54,965 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:39:55,584 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:48:26,250 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:48:26,251 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-10-21 17:48:46,776 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:48:47,201 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:48:47,619 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:56:34,727 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-10-21 17:56:34,727 - ERROR - ⚠️ Registros problemáticos en este lote: 1
+2025-10-21 17:56:34,789 - INFO - ✅ Carga completada: 389559 registros insertados exitosamente
+2025-10-21 17:56:34,789 - WARNING - ⚠️ 11 registros con problemas
+2025-10-21 17:56:34,816 - INFO - 📄 Lista de registros problemáticos guardada en 'registros_problematicos.csv'
+2025-10-21 17:56:34,901 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-22 11:43:24,479 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-22 11:43:24,479 - INFO - 🔍 Analizando muestra de datos...
+2025-10-22 11:43:24,506 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-22 11:43:24,506 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-22 11:45:05,395 - INFO - ✅ Carga completada: 343380 registros insertados exitosamente
+2025-10-22 11:45:05,430 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-23 11:44:58,120 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-23 11:44:58,121 - INFO - 🔍 Analizando muestra de datos...
+2025-10-23 11:44:58,146 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-23 11:44:58,146 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-23 11:46:16,739 - ERROR - Intento 1 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:46:18,440 - ERROR - Intento 2 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:46:20,252 - ERROR - Intento 3 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:51:02,948 - ERROR - ❌ Error persistente al insertar lote: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:51:02,949 - ERROR - ⚠️ Registros problemáticos en este lote: 18
+2025-10-23 11:52:25,366 - ERROR - Intento 1 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:52:26,909 - ERROR - Intento 2 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:52:28,610 - ERROR - Intento 3 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:57:36,897 - ERROR - ❌ Error persistente al insertar lote: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:57:36,897 - ERROR - ⚠️ Registros problemáticos en este lote: 22
+2025-10-23 11:59:03,140 - ERROR - Intento 1 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:59:04,726 - ERROR - Intento 2 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 11:59:06,594 - ERROR - Intento 3 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 12:04:13,636 - ERROR - ❌ Error persistente al insertar lote: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 12:04:13,637 - ERROR - ⚠️ Registros problemáticos en este lote: 31
+2025-10-23 12:04:43,222 - ERROR - Intento 1 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 12:04:43,820 - ERROR - Intento 2 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 12:04:44,457 - ERROR - Intento 3 de 3 fallido: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 12:06:21,372 - ERROR - ❌ Error persistente al insertar lote: ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server]Invalid character value for cast specification (0) (SQLExecute)')
+2025-10-23 12:06:21,372 - ERROR - ⚠️ Registros problemáticos en este lote: 9
+2025-10-23 12:06:21,392 - INFO - ✅ Carga completada: 334092 registros insertados exitosamente
+2025-10-23 12:06:21,393 - WARNING - ⚠️ 80 registros con problemas
+2025-10-23 12:06:21,410 - INFO - 📄 Lista de registros problemáticos guardada en 'registros_problematicos.csv'
+2025-10-23 12:06:21,446 - INFO - 🎉 Proceso finalizado exitosamente
+2025-10-27 13:28:37,699 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-10-27 13:28:37,700 - INFO - 🔍 Analizando muestra de datos...
+2025-10-27 13:28:37,729 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-10-27 13:28:37,730 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-10-27 13:43:44,142 - INFO - ✅ Carga completada: 1125775 registros insertados exitosamente
+2025-10-27 13:43:44,176 - INFO - 🎉 Proceso finalizado exitosamente
+2025-11-10 10:39:58,428 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-11-10 10:39:58,429 - INFO - 🔍 Analizando muestra de datos...
+2025-11-10 10:39:58,429 - ERROR - ❌ Error crítico: [Errno 2] No such file or directory: 'Studio Flow Execution Report 2025-11-10T1027.json_label'
+2025-11-10 10:40:28,106 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-11-10 10:40:28,107 - INFO - 🔍 Analizando muestra de datos...
+2025-11-10 10:40:28,142 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-11-10 10:40:28,142 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-11-10 10:41:57,092 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:41:58,021 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:41:59,080 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:45:58,570 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:45:58,570 - ERROR - ⚠️ Registros problemáticos en este lote: 6
+2025-11-10 10:46:49,063 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:46:49,818 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:46:50,646 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:51:10,178 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:51:10,179 - ERROR - ⚠️ Registros problemáticos en este lote: 6
+2025-11-10 10:51:46,881 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 40 buffer 30', 'HY000')
+2025-11-10 10:51:47,669 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 40 buffer 30', 'HY000')
+2025-11-10 10:51:48,720 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 40 buffer 30', 'HY000')
+2025-11-10 10:55:59,600 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 40 buffer 30', 'HY000')
+2025-11-10 10:55:59,600 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-11-10 10:56:38,982 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:56:39,641 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 10:56:40,349 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:04:41,351 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:04:41,352 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-11-10 11:05:20,986 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:05:21,587 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:05:22,175 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:12:47,829 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:12:47,830 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-11-10 11:13:25,799 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:13:26,531 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:13:27,259 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:19:46,973 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:19:46,973 - ERROR - ⚠️ Registros problemáticos en este lote: 7
+2025-11-10 11:20:16,006 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:20:16,640 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:20:17,202 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:26:01,186 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:26:01,187 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-11-10 11:26:35,397 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:26:36,188 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:26:36,817 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:34:36,350 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:34:36,351 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-11-10 11:35:14,934 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:35:15,722 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:35:16,287 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:42:37,992 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:42:37,993 - ERROR - ⚠️ Registros problemáticos en este lote: 7
+2025-11-10 11:43:26,957 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:43:28,018 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:43:28,692 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:49:32,858 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:49:32,858 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-11-10 11:50:10,832 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:50:11,658 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:50:12,324 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:58:39,852 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:58:39,852 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-11-10 11:59:18,228 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:59:19,237 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 11:59:20,150 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:07:56,387 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:07:56,387 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-11-10 12:08:45,653 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:08:46,496 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:08:47,437 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:14:59,957 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:14:59,958 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-11-10 12:15:26,991 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:15:27,568 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:15:28,284 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:24:44,479 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:24:44,479 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-11-10 12:25:16,697 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:25:17,316 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:25:18,284 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:34:11,215 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:34:11,216 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-11-10 12:35:02,582 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:35:03,419 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:35:04,818 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:44:52,439 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:44:52,440 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-11-10 12:45:34,462 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 40 buffer 30', 'HY000')
+2025-11-10 12:45:35,397 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 40 buffer 30', 'HY000')
+2025-11-10 12:45:36,396 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 40 buffer 30', 'HY000')
+2025-11-10 12:57:58,922 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 40 buffer 30', 'HY000')
+2025-11-10 12:57:58,934 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-11-10 12:58:27,902 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:58:28,768 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 12:58:29,632 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:08:33,273 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:08:33,274 - ERROR - ⚠️ Registros problemáticos en este lote: 7
+2025-11-10 13:09:53,142 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:09:54,273 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:09:55,484 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:14:26,497 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:14:26,498 - ERROR - ⚠️ Registros problemáticos en este lote: 9
+2025-11-10 13:15:40,430 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:15:41,791 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:15:42,869 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:20:12,736 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:20:12,737 - ERROR - ⚠️ Registros problemáticos en este lote: 8
+2025-11-10 13:21:29,320 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:21:30,636 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:21:31,689 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:25:53,259 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:25:53,260 - ERROR - ⚠️ Registros problemáticos en este lote: 7
+2025-11-10 13:26:49,962 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:26:50,835 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:26:51,546 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:33:21,426 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:33:21,427 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-11-10 13:34:44,753 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:34:46,141 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:34:47,300 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:41:25,437 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:41:25,438 - ERROR - ⚠️ Registros problemáticos en este lote: 8
+2025-11-10 13:44:10,615 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:44:11,428 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:44:12,114 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:49:08,008 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:49:08,008 - ERROR - ⚠️ Registros problemáticos en este lote: 6
+2025-11-10 13:50:30,659 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:50:32,154 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:50:33,430 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:55:52,378 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:55:52,378 - ERROR - ⚠️ Registros problemáticos en este lote: 6
+2025-11-10 13:57:16,857 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:57:18,181 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 13:57:19,685 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:02:43,667 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:02:43,667 - ERROR - ⚠️ Registros problemáticos en este lote: 9
+2025-11-10 14:04:02,851 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:04:04,028 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:04:05,601 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:09:07,821 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:09:07,821 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-11-10 14:10:29,700 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:10:31,053 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:10:32,725 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:15:35,313 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:15:35,314 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-11-10 14:16:55,823 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:16:57,203 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:16:58,865 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:22:11,543 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:22:11,544 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-11-10 14:23:31,615 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:23:32,718 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:23:34,083 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:28:22,610 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:28:22,610 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-11-10 14:30:14,522 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:30:15,833 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:30:17,194 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:35:44,927 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:35:44,928 - ERROR - ⚠️ Registros problemáticos en este lote: 6
+2025-11-10 14:37:06,528 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:37:07,736 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:37:08,926 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:42:35,254 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:42:35,255 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-11-10 14:43:58,210 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:43:59,394 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:44:00,606 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:49:46,855 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:49:46,856 - ERROR - ⚠️ Registros problemáticos en este lote: 7
+2025-11-10 14:51:16,147 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:51:17,822 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:51:19,200 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:56:48,615 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:56:48,616 - ERROR - ⚠️ Registros problemáticos en este lote: 7
+2025-11-10 14:58:10,411 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:58:11,723 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 14:58:12,800 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 15:03:23,109 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 15:03:23,110 - ERROR - ⚠️ Registros problemáticos en este lote: 8
+2025-11-10 15:04:16,064 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 15:04:16,632 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 15:04:17,297 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 15:07:43,197 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-10 15:07:43,198 - ERROR - ⚠️ Registros problemáticos en este lote: 5
+2025-11-10 15:07:43,246 - INFO - ✅ Carga completada: 3660267 registros insertados exitosamente
+2025-11-10 15:07:43,247 - WARNING - ⚠️ 194 registros con problemas
+2025-11-10 15:07:43,289 - INFO - 📄 Lista de registros problemáticos guardada en 'registros_problematicos.csv'
+2025-11-10 15:07:43,368 - INFO - 🎉 Proceso finalizado exitosamente
+2025-11-11 10:58:50,991 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-11-11 10:58:50,992 - INFO - 🔍 Analizando muestra de datos...
+2025-11-11 10:58:51,021 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-11-11 10:58:51,021 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-11-11 10:59:16,213 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 10:59:16,682 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 10:59:17,247 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:06:16,519 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:06:16,519 - ERROR - ⚠️ Registros problemáticos en este lote: 11
+2025-11-11 11:07:17,121 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:07:17,902 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:07:18,952 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:18:18,645 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:18:18,646 - ERROR - ⚠️ Registros problemáticos en este lote: 10
+2025-11-11 11:19:49,423 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:19:50,769 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:19:52,361 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:26:19,992 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:26:19,992 - ERROR - ⚠️ Registros problemáticos en este lote: 8
+2025-11-11 11:27:05,711 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:27:06,307 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:27:07,059 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:30:33,509 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-11-11 11:30:33,509 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-11-11 11:30:33,549 - INFO - ✅ Carga completada: 351447 registros insertados exitosamente
+2025-11-11 11:30:33,549 - WARNING - ⚠️ 33 registros con problemas
+2025-11-11 11:30:33,593 - INFO - 📄 Lista de registros problemáticos guardada en 'registros_problematicos.csv'
+2025-11-11 11:30:33,674 - INFO - 🎉 Proceso finalizado exitosamente
+2025-12-04 20:34:43,017 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-12-04 20:34:43,018 - INFO - 🔍 Analizando muestra de datos...
+2025-12-04 20:34:43,018 - ERROR - ❌ Error crítico: [Errno 2] No such file or directory: 'Studio Flow Execution Report 2025-12-04T1747.json_label'
+2025-12-04 20:35:25,178 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-12-04 20:35:25,178 - INFO - 🔍 Analizando muestra de datos...
+2025-12-04 20:35:25,178 - ERROR - ❌ Error crítico: [Errno 2] No such file or directory: 'Studio Flow Execution Report 2025-12-04T1747.json_label'
+2025-12-04 20:36:04,656 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-12-04 20:36:04,657 - INFO - 🔍 Analizando muestra de datos...
+2025-12-04 20:36:04,695 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-12-04 20:36:04,696 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-12-04 20:36:33,974 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:36:34,552 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:36:35,244 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:40:09,215 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:40:09,216 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-12-04 20:40:34,382 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:40:34,968 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:40:35,655 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:43:48,484 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:43:48,484 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-12-04 20:44:13,135 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:44:13,763 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:44:14,506 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:48:27,485 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:48:27,486 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-12-04 20:49:04,619 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:49:05,277 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:49:06,045 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:53:38,940 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:53:38,940 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-12-04 20:54:04,013 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:54:04,638 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 20:54:05,242 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:02:46,072 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:02:46,072 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-12-04 21:03:15,309 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:03:15,895 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:03:16,487 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:12:24,388 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:12:24,388 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-12-04 21:12:50,061 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:12:50,766 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:12:51,465 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:20:36,639 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:20:36,640 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-12-04 21:21:02,161 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:21:02,933 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:21:03,575 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:28:42,683 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:28:42,684 - ERROR - ⚠️ Registros problemáticos en este lote: 2
+2025-12-04 21:29:08,703 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:29:09,424 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:29:09,996 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:36:47,520 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:36:47,521 - ERROR - ⚠️ Registros problemáticos en este lote: 3
+2025-12-04 21:37:13,261 - ERROR - Intento 1 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:37:13,996 - ERROR - Intento 2 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:37:14,604 - ERROR - Intento 3 de 3 fallido: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:44:45,003 - ERROR - ❌ Error persistente al insertar lote: ('String data, right truncation: length 32 buffer 30', 'HY000')
+2025-12-04 21:44:45,004 - ERROR - ⚠️ Registros problemáticos en este lote: 4
+2025-12-04 21:44:48,733 - INFO - ✅ Carga completada: 1010593 registros insertados exitosamente
+2025-12-04 21:44:48,733 - WARNING - ⚠️ 31 registros con problemas
+2025-12-04 21:44:48,762 - INFO - 📄 Lista de registros problemáticos guardada en 'registros_problematicos.csv'
+2025-12-04 21:44:48,768 - INFO - 🎉 Proceso finalizado exitosamente
+2025-12-05 09:59:40,728 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-12-05 09:59:40,728 - INFO - 🔍 Analizando muestra de datos...
+2025-12-05 09:59:40,758 - INFO - 📊 Longitudes máximas detectadas: {}
+2025-12-05 09:59:40,758 - INFO - 📊 Resultados del análisis:
+{
+  "total_analyzed": 5000,
+  "valid_values": 5000,
+  "problematic_values": 0,
+  "common_problems": {},
+  "max_lengths": {}
+}
+2025-12-05 10:01:39,518 - INFO - ✅ Carga completada: 323659 registros insertados exitosamente
+2025-12-05 10:01:39,540 - INFO - 🎉 Proceso finalizado exitosamente
+2025-12-15 12:21:11,125 - INFO - 🚀 Iniciando carga masiva de datos...
+2025-12-15 14:39:21,589 - INFO - ✅ Carga completada: 13520451 registros insertados exitosamente
+2025-12-15 14:39:21,607 - INFO - 🎉 Proceso finalizado exitosamente
+2026-01-12 09:20:02,926 - INFO - 🚀 Iniciando carga masiva de datos...
+2026-01-12 10:36:40,194 - INFO - ✅ Carga completada: 5571631 registros insertados exitosamente
+2026-01-12 10:36:40,247 - INFO - 🎉 Proceso finalizado exitosamente

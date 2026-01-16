@@ -1,0 +1,35 @@
+2025-10-11 07:20:02,166 - INFO - ============================================================
+2025-10-11 07:20:02,167 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-10-11 07:20:02,167 - INFO - 📅 Fecha/Hora inicio: 2025-10-11 07:20:02
+2025-10-11 07:20:02,167 - INFO - ============================================================
+2025-10-11 07:20:02,168 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-10-11 07:20:02,169 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-10-11 07:20:21,652 - INFO - ✅ Completado exitosamente: Scraping de Atom (Selenium)
+2025-10-11 07:20:21,679 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-11 07:20:31,687 - INFO - 📋 Paso 2/4: Carga JSON a SQL Server
+2025-10-11 07:20:31,716 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-10-11 07:20:32,111 - INFO - Output de base_marcarle_retenciones/emergencias/insumo_jhoan_atom.py:
+No se encontraron archivos .csv/.json que coincidan.
+
+2025-10-11 07:20:32,111 - INFO - ✅ Completado exitosamente: Carga JSON a SQL Server
+2025-10-11 07:20:32,112 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-11 07:20:42,113 - INFO - 📋 Paso 3/4: Consulta SQL y carga Google Sheets
+2025-10-11 07:20:42,115 - INFO - 🚀 Iniciando: Consulta SQL y carga Google Sheets
+2025-10-11 07:21:08,544 - INFO - Output de base_marcarle_retenciones/query_sql_carga_sheet.py:
+Datos completos subidos a hoja bdd.
+
+2025-10-11 07:21:08,544 - INFO - ✅ Completado exitosamente: Consulta SQL y carga Google Sheets
+2025-10-11 07:21:08,545 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-10-11 07:21:18,546 - INFO - 📋 Paso 4/4: Envío de correo de resumen
+2025-10-11 07:21:18,549 - INFO - 🚀 Iniciando: Envío de correo de resumen
+2025-10-11 07:21:20,829 - INFO - Output de base_marcarle_retenciones/correo_retencion.py:
+Correo enviado correctamente.
+
+2025-10-11 07:21:20,830 - INFO - ✅ Completado exitosamente: Envío de correo de resumen
+2025-10-11 07:21:20,831 - INFO - ⏱️ Esperando 5 segundos antes del siguiente paso...
+2025-10-11 07:21:25,832 - INFO - ============================================================
+2025-10-11 07:21:25,833 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-10-11 07:21:25,834 - INFO - 📅 Hora fin: 2025-10-11 07:21:25
+2025-10-11 07:21:25,834 - INFO - ⏱️ Duración total: 0:01:23.665847
+2025-10-11 07:21:25,835 - INFO - ✅ Scripts exitosos: 4/4
+2025-10-11 07:21:25,835 - INFO - 🎉 PROCESO COMPLETADO EXITOSAMENTE

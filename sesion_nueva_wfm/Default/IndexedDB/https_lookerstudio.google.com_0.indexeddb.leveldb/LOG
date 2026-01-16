@@ -1,0 +1,14 @@
+2025/12/29-17:03:40.720 49ac Reusing MANIFEST C:\Users\Promass\Documents\HILARIO\proyecto_etl\sesion_nueva_wfm\Default\IndexedDB\https_lookerstudio.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/29-17:03:40.720 49ac Recovering log #42
+2025/12/29-17:03:40.721 49ac Reusing old log C:\Users\Promass\Documents\HILARIO\proyecto_etl\sesion_nueva_wfm\Default\IndexedDB\https_lookerstudio.google.com_0.indexeddb.leveldb/000042.log 
+2025/12/29-17:03:40.722 49ac Delete type=2 #40
+2025/12/29-17:03:40.737 5024 Level-0 table #47: started
+2025/12/29-17:03:40.739 5024 Level-0 table #47: 928 bytes OK
+2025/12/29-17:03:40.741 5024 Delete type=0 #42
+2025/12/29-17:03:40.741 49ac Manual compaction at level-0 from '\x00\x0f\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0f\x00\x00\x05' @ 497 : 1
+2025/12/29-17:03:40.742 49ac Compacting 1@0 + 1@1 files
+2025/12/29-17:03:40.744 49ac Generated table #48@0: 41 keys, 924 bytes
+2025/12/29-17:03:40.744 49ac Compacted 1@0 + 1@1 files => 924 bytes
+2025/12/29-17:03:40.745 49ac compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/12/29-17:03:40.745 49ac Delete type=2 #47
+2025/12/29-17:03:40.746 49ac Manual compaction at level-0 from '\x00\x0f\x00\x00\x05' @ 497 : 1 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at (end)

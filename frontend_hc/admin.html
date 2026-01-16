@@ -1,0 +1,69 @@
+<!-- ========== admin.html (gestión de usuarios) ================== -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin • Usuarios</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <h2>Usuarios</h2>
+  <button id="btnNuevo">➕ Crear usuario</button>
+  <table id="tblUsuarios" border="1" cellpadding="5">
+    <thead><tr><th>ID</th><th>Nombre</th><th>Email</th><th>Rol</th></tr></thead>
+    <tbody></tbody>
+  </table>
+
+  <dialog id="dlg">
+    <h3>Nuevo usuario</h3>
+    <label>Núm. empleado</label><input id="mNum" /><br />
+    <label>Nombre</label><input id="mNom" /><br />
+    <label>Contraseña</label><input id="mPass" type="password" /><br />
+    <label>Rol</label>
+    <select id="mRol">
+      <option value="agente">Agente</option><option value="supervisor">Supervisor</option>
+      <option value="coordinador">Coordinador</option><option value="gerente">Gerente</option><option value="rh">RH</option>
+    </select><br /><br />
+    <p id="mMsg"></p>
+    <button id="mGuardar">Guardar</button>
+    <button onclick="dlg.close()">Cancelar</button>
+  </dialog>
+
+  <script type="module">
+    import { apiFetch } from "./js/api.js";
+
+    const tbody = document.querySelector("#tblUsuarios tbody");
+    const dlg   = document.getElementById("dlg");
+    btnNuevo.onclick = () => dlg.showModal();
+
+    mGuardar.onclick = async () => {
+      const email = `${mNum.value.trim()}@gpmass.com`;
+      try {
+        await apiFetch("/usuarios", "POST", {
+          nombre: mNom.value.trim(),
+          email,
+          password: mPass.value,
+          rol: mRol.value,
+        });
+        mMsg.textContent = "✅ Creado";
+        dlg.close();
+        carga();
+      } catch (e) {
+        mMsg.textContent = "❌ " + e.message;
+      }
+    };
+
+    async function carga() {
+      const users = await apiFetch("/usuarios");
+      tbody.innerHTML = "";
+      users.forEach((u) =>
+        tbody.insertAdjacentHTML(
+          "beforeend",
+          `<tr><td>${u.id_usuario}</td><td>${u.nombre}</td><td>${u.email}</td><td>${u.rol}</td></tr>`
+        )
+      );
+    }
+    carga();
+  </script>
+</body>
+</html>

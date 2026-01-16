@@ -1,0 +1,82 @@
+2025-09-21 07:20:01,890 - INFO - ============================================================
+2025-09-21 07:20:01,890 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-21 07:20:01,890 - INFO - 📅 Fecha/Hora inicio: 2025-09-21 07:20:01
+2025-09-21 07:20:01,891 - INFO - ============================================================
+2025-09-21 07:20:01,891 - INFO - 📋 Paso 1/4: Scraping de Atom (Selenium)
+2025-09-21 07:20:01,891 - INFO - 🚀 Iniciando: Scraping de Atom (Selenium)
+2025-09-21 07:20:53,088 - ERROR - ❌ ERROR en Scraping de Atom (Selenium): Código 1
+Error: Traceback (most recent call last):
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\base_marcarle_retenciones\extracion_atom.py", line 80, in <module>
+    driver.switch_to.frame(iframe)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\switch_to.py", line 92, in frame
+    self._driver.execute(Command.SWITCH_TO_FRAME, {"id": frame_reference})
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Promass\Documents\HILARIO\proyecto_etl\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=140.0.7339.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7fee030f5+79493]
+	GetHandleVerifier [0x0x7ff7fee03150+79584]
+	(No symbol) [0x0x7ff7feb801ba]
+	(No symbol) [0x0x7ff7feb87cfe]
+	(No symbol) [0x0x7ff7feb8adef]
+	(No symbol) [0x0x7ff7feb8aeaf]
+	(No symbol) [0x0x7ff7febdbcd1]
+	(No symbol) [0x0x7ff7fec2ad6e]
+	(No symbol) [0x0x7ff7fec0070a]
+	(No symbol) [0x0x7ff7fec28b8b]
+	(No symbol) [0x0x7ff7fec004e3]
+	(No symbol) [0x0x7ff7febc8e92]
+	(No symbol) [0x0x7ff7febc9c63]
+	GetHandleVerifier [0x0x7ff7ff0c0dbd+2954061]
+	GetHandleVerifier [0x0x7ff7ff0bb02a+2930106]
+	GetHandleVerifier [0x0x7ff7ff0db357+3061991]
+	GetHandleVerifier [0x0x7ff7fee1d60e+187294]
+	GetHandleVerifier [0x0x7ff7fee2557f+219919]
+	GetHandleVerifier [0x0x7ff7fee0c294+116772]
+	GetHandleVerifier [0x0x7ff7fee0c449+117209]
+	GetHandleVerifier [0x0x7ff7fedf2618+11176]
+	BaseThreadInitThunk [0x0x7fffc0d1e8d7+23]
+	RtlUserThreadStart [0x0x7fffc1a48d9c+44]
+
+
+2025-09-21 07:20:53,092 - ERROR - 💀 Fallo crítico detectado. Deteniendo proceso.
+2025-09-21 07:20:53,092 - INFO - ============================================================
+2025-09-21 07:20:53,092 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-21 07:20:53,092 - INFO - 📅 Hora fin: 2025-09-21 07:20:53
+2025-09-21 07:20:53,092 - INFO - ⏱️ Duración total: 0:00:51.202500
+2025-09-21 07:20:53,093 - INFO - ✅ Scripts exitosos: 0/4
+2025-09-21 07:20:53,093 - ERROR - ❌ PROCESO COMPLETADO CON ERRORES
+2025-09-21 08:14:25,899 - INFO - ============================================================
+2025-09-21 08:14:25,899 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-21 08:14:25,900 - INFO - 📅 Fecha/Hora inicio: 2025-09-21 08:14:25
+2025-09-21 08:14:25,900 - INFO - ============================================================
+2025-09-21 08:14:25,900 - INFO - 📋 Paso 1/3: Carga JSON a SQL Server
+2025-09-21 08:14:25,900 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-09-21 08:14:49,056 - INFO - ✅ Completado exitosamente: Carga JSON a SQL Server
+2025-09-21 08:14:49,056 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-21 08:14:59,056 - INFO - 📋 Paso 2/3: Consulta SQL y carga Google Sheets
+2025-09-21 08:14:59,057 - INFO - 🚀 Iniciando: Consulta SQL y carga Google Sheets
+2025-09-21 08:15:05,170 - INFO - Output de base_marcarle_retenciones/query_sql_carga_sheet.py:
+Datos completos subidos a hoja bdd.
+
+2025-09-21 08:15:05,170 - INFO - ✅ Completado exitosamente: Consulta SQL y carga Google Sheets
+2025-09-21 08:15:05,170 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-21 08:15:15,172 - INFO - 📋 Paso 3/3: Envío de correo de resumen
+2025-09-21 08:15:15,172 - INFO - 🚀 Iniciando: Envío de correo de resumen
+2025-09-21 08:15:17,613 - INFO - Output de base_marcarle_retenciones/correo_retencion.py:
+Correo enviado correctamente.
+
+2025-09-21 08:15:17,614 - INFO - ✅ Completado exitosamente: Envío de correo de resumen
+2025-09-21 08:15:17,614 - INFO - ⏱️ Esperando 5 segundos antes del siguiente paso...
+2025-09-21 08:15:22,615 - INFO - ============================================================
+2025-09-21 08:15:22,615 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-21 08:15:22,615 - INFO - 📅 Hora fin: 2025-09-21 08:15:22
+2025-09-21 08:15:22,616 - INFO - ⏱️ Duración total: 0:00:56.715804
+2025-09-21 08:15:22,616 - INFO - ✅ Scripts exitosos: 3/3
+2025-09-21 08:15:22,616 - INFO - 🎉 PROCESO COMPLETADO EXITOSAMENTE

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonos WFM - Seguimiento de Resultados</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/papaparse@5.3.0/papaparse.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/chart.js@3.7.0/dist/chart.min.css">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <link rel="stylesheet" href="reports.css">
+</head>
+<body>
+    <div class="reports-container">
+        <header class="reports-header">
+            <a href="../../index.html" class="back-button">← Volver al inicio</a>
+            <div class="header-content">
+                <h1>Bonos WFM - Seguimiento de Resultados</h1>
+                <p>Consulta el historial de bonos por agente y visualiza su desempeño a lo largo del tiempo.</p>
+            </div>
+        </header>
+        
+        <main class="reports-main">
+            <section class="search-section card">
+                <h2>Buscar Agente</h2>
+                <div class="search-form">
+                    <div class="form-group">
+                        <label for="employee-number">Número de Empleado:</label>
+                        <input type="text" id="employee-number" placeholder="Ej: A-12345" class="search-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="date-from">Desde:</label>
+                        <input type="month" id="date-from" class="date-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="date-to">Hasta:</label>
+                        <input type="month" id="date-to" class="date-input">
+                    </div>
+                    <button id="search-btn" class="search-button">Buscar</button>
+                </div>
+            </section>
+
+            <section id="agent-info" class="agent-info card" style="display: none;">
+                <div class="agent-header">
+                    <div class="agent-avatar">👤</div>
+                    <div class="agent-details">
+                        <h2 id="agent-name">Nombre del Agente</h2>
+                        <p>Número de empleado: <span id="agent-id">-</span></p>
+                        <p>Supervisor: <span id="supervisor">-</span></p>
+                        <p>Fecha de ingreso: <span id="hired-date">-</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="dashboard-grid">
+                <section class="summary-cards">
+                    <div class="summary-card">
+                        <h3>Bono Promedio</h3>
+                        <div class="metric-value" id="avg-bonus">-</div>
+                        <div class="metric-change" id="bonus-trend">
+                            <span class="trend-icon">→</span> <span class="trend-text">Sin datos previos</span>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Último Período</h3>
+                        <div class="metric-value" id="last-period-bonus">-</div>
+                        <div class="metric-period" id="last-period">-</div>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Mejor Período</h3>
+                        <div class="metric-value" id="best-bonus">-</div>
+                        <div class="metric-period" id="best-period">-</div>
+                    </div>
+                </section>
+
+                <section class="chart-section card">
+                    <div class="section-header">
+                        <h2>Evolución del Bono</h2>
+                        <div class="chart-legend">
+                            <span class="legend-item"><span class="legend-color" style="background-color: #024076;"></span> % Asignación</span>
+                            <span class="legend-item"><span class="legend-color" style="background-color: #4CAF50;"></span> Meta</span>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="bonus-chart"></canvas>
+                    </div>
+                </section>
+
+                <section class="data-table card">
+                    <div class="section-header">
+                        <h2>Historial Detallado</h2>
+                        <button id="export-csv" class="export-button">Exportar a CSV</button>
+                    </div>
+                    <div class="table-container">
+                        <table id="bonus-table">
+                            <thead></thead>
+                            <tbody id="bonus-table-body">
+                                <!-- Datos se cargarán dinámicamente -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer class="reports-footer">
+            <p>© 2025 WFM - Sistema de Gestión de Bonos. Uso exclusivo interno.</p>
+        </footer>
+    </div>
+
+    <!-- Modal para detalles -->
+    <div id="details-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Detalles del Período</h2>
+            <div id="period-details">
+                <!-- Contenido dinámico -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.3.0/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.7.0/dist/chart.min.js"></script>
+    <script src="reports.js"></script>
+</body>
+</html>

@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Membership Rewards - Business Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', Arial, sans-serif; /* Modificado: Nueva tipografía */
+            background: linear-gradient(135deg, #006fcf 0%, #004c8c 50%, #002c52 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,44,82,0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #006fcf 0%, #004c8c 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            display: flex; /* Agregado: Para alinear elementos */
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -50%;
+            width: 200%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            animation: shimmer 3s infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+    
+        .amex-logo-image {
+            width: 300px; /* Tamaño del logo */
+            height: auto;
+            margin-bottom: 15px; /* Espacio debajo del logo */
+        }
+        
+        .header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: 300;
+            letter-spacing: -1px;
+        }
+        
+        .header p {
+            opacity: 0.9;
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+        
+        .amex-logo {
+            display: inline-block;
+            background: white;
+            color: #006fcf;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-top: 15px;
+            font-size: 0.9em;
+            letter-spacing: 2px;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .input-section {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8f2ff 100%);
+            border-radius: 16px;
+            padding: 35px;
+            margin-bottom: 35px;
+            border: 1px solid #e1ecf7;
+        }
+        
+        .section-title {
+            color: #004c8c;
+            font-size: 1.6em;
+            margin-bottom: 25px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .input-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+        
+        .input-group {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px solid #e1ecf7;
+            transition: all 0.3s ease;
+        }
+        
+        .input-group:hover {
+            border-color: #006fcf;
+            box-shadow: 0 8px 25px rgba(0,111,207,0.1);
+        }
+        
+        .input-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #004c8c;
+            font-size: 1.1em;
+        }
+        
+        .input-group input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e1ecf7;
+            border-radius: 8px;
+            font-size: 1.1em;
+            transition: border-color 0.3s;
+            background: #fafbff;
+        }
+        
+        .input-group input:focus {
+            outline: none;
+            border-color: #006fcf;
+            background: white;
+        }
+        
+        .calculate-btn {
+            background: linear-gradient(135deg, #006fcf 0%, #004c8c 100%);
+            color: white;
+            padding: 18px 40px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.3em;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .calculate-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(0,111,207,0.3);
+        }
+        
+        .calculate-btn:active {
+            transform: translateY(0);
+        }
+        
+        .tabs {
+            display: flex;
+            background: #f1f6ff;
+            border-radius: 12px;
+            padding: 8px;
+            margin: 30px 0;
+            overflow-x: auto;
+        }
+        
+        .tab {
+            flex: 1;
+            padding: 12px 20px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: 600;
+            color: #666;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            min-width: 150px;
+        }
+        
+        .tab.active {
+            background: #006fcf;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,111,207,0.3);
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .result-card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 8px 30px rgba(0,44,82,0.1);
+            border-left: 5px solid #006fcf;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .result-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(45deg, transparent, rgba(0,111,207,0.05));
+            border-radius: 50%;
+            transform: translate(30px, -30px);
+        }
+        
+        .result-card.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        
+        .result-card.promo {
+            border-left-color: #00a651;
+            background: linear-gradient(135deg, #ffffff 0%, #f0fff4 100%);
+        }
+        
+        .result-card h3 {
+            color: #004c8c;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .result-value {
+            font-size: 2.2em;
+            font-weight: bold;
+            color: #006fcf;
+            margin-bottom: 10px;
+        }
+        
+        .result-value.promo {
+            color: #00a651;
+        }
+        
+        .result-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        
+        .promo-badge {
+            background: #00a651;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        
+        .warning {
+            background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+            color: #e65100;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #ff9800;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+        
+        .info-section {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 35px;
+            border: 1px solid #90caf9;
+        }
+        
+        .info-section h3 {
+            color: #004c8c;
+            margin-bottom: 20px;
+            font-size: 1.4em;
+            font-weight: 600;
+        }
+        
+        .info-section ul {
+            padding-left: 20px;
+        }
+        
+        .info-section li {
+            margin-bottom: 12px;
+            color: #004c8c;
+            line-height: 1.5;
+        }
+        
+        .transfer-section {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #e1ecf7;
+            margin-top: 20px;
+        }
+        
+        .transfer-option {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: #f8f9ff;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #e1ecf7;
+        }
+        
+        .transfer-option:hover {
+            background: #e8f2ff;
+            border-color: #006fcf;
+        }
+        
+        .partner-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .partner-logo {
+            width: 50px; /* MODIFICADO: Ahora es igual que los establecimientos */
+            height: 50px; /* MODIFICADO: Ahora es igual que los establecimientos */
+            border-radius: 8px; /* MODIFICADO: Cuadrado, como los establecimientos */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.8em;
+            text-align: center;
+            flex-shrink: 0;
+            overflow: hidden; 
+        }
+        
+        /* AGREGADO: Nueva regla para que la imagen se ajuste perfectamente */
+        .partner-logo img {
+            width: 100%;
+            height: auto;
+        }
+        
+        .conversion-rate {
+            font-weight: 600;
+            color: #004c8c;
+        }
+        
+        .bonus-indicator {
+            background: #00a651;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.7em;
+            font-weight: bold;
+        }
+        
+        .establishments-section {
+            margin-bottom: 30px;
+        }
+        
+        .category-header {
+            background: linear-gradient(135deg, #004c8c 0%, #006fcf 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px 12px 0 0;
+            font-size: 1.3em;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .establishments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            background: white;
+            padding: 20px;
+            border-radius: 0 0 12px 12px;
+            border: 1px solid #e1ecf7;
+            border-top: none;
+        }
+        
+        .establishment-card {
+            background: #f8f9ff;
+            border: 1px solid #e1ecf7;
+            border-radius: 8px;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s ease;
+            transform: translateY(20px);
+            opacity: 0;
+        }
+        
+        .establishment-card:hover {
+            background: white;
+            border-color: #006fcf;
+            box-shadow: 0 4px 15px rgba(0,111,207,0.1);
+            transform: translateY(-2px);
+        }
+        
+        .establishment-card.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        
+        .establishment-logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.8em;
+            text-align: center;
+            flex-shrink: 0;
+            overflow: hidden; /* Agregado: para que la imagen no se salga */
+        }
+        
+        .establishment-logo img {
+            width: 100%;
+            height: auto;
+        }
+    
+        .logo-retail { background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%); color: white; }
+        .logo-travel { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; }
+        .logo-services { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+        .logo-entertainment { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; }
+        .logo-cause { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: white; }
+        
+        .establishment-info h4 {
+            color: #004c8c;
+            margin-bottom: 5px;
+            font-size: 1em;
+        }
+        
+        .establishment-category {
+            color: #666;
+            font-size: 0.8em;
+        }
+        
+        .amex-badge {
+            background: #006fcf;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.7em;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+    
+        .disclaimer {
+            font-size: 0.8em;
+            color: #666;
+            margin-top: 30px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-left: 4px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://res.cloudinary.com/dhlt19two/image/upload/v1758229681/641d7faa-d83f-4f27-a594-09dcda231525_mvegf5.png" alt="Logo de American Express" class="amex-logo-image">
+            <p>The Business Card American Express</p>
+            <div class="amex-logo">AMERICAN EXPRESS</div>
+        </div>
+        
+        <div class="content">
+            <div class="input-section">
+                <h2 class="section-title">💼 Configure sus gastos empresariales</h2>
+                
+                <div class="input-grid">
+                    <div class="input-group">
+                        <label for="gastoTotal">Gasto Total Mensual (MXN)</label>
+                        <input type="text" id="gastoTotal" placeholder="Ej: 100,000" oninput="formatInput(this)">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="gastoPeaje">Gasto en Peaje Mensual (MXN)</label>
+                        <input type="text" id="gastoPeaje" placeholder="Ej: 5,000" oninput="formatInput(this)">
+                    </div>
+                </div>
+                
+                <button class="calculate-btn" onclick="calcularBeneficios()">
+                    Calcular Mis Beneficios
+                </button>
+            </div>
+            
+            <div class="tabs">
+                <button class="tab active" onclick="showTab('puntos')">Puntos Acumulados</button>
+                <button class="tab" onclick="showTab('canjes')">Opciones de Canje</button>
+                <button class="tab" onclick="showTab('promociones')">Promociones Activas</button>
+                <button class="tab" onclick="showTab('transferencias')">Transferencias</button>
+                <button class="tab" onclick="showTab('establecimientos')">Establecimientos</button>
+            </div>
+            
+            <div id="puntos" class="tab-content active">
+                <div id="results-puntos" class="results-grid" style="display: none;">
+                    </div>
+            </div>
+            
+            <div id="canjes" class="tab-content">
+                <div id="results-canjes" class="results-grid" style="display: none;">
+                    </div>
+            </div>
+            
+            <div id="promociones" class="tab-content">
+                <div id="results-promociones" class="results-grid" style="display: none;">
+                    </div>
+            </div>
+            
+            <div id="transferencias" class="tab-content">
+                <div id="results-transferencias" class="transfer-section" style="display: none;">
+                    </div>
+            </div>
+            
+            <div id="establecimientos" class="tab-content">
+                <div class="establishments-section">
+                    <div class="category-header">
+                        <span>🛍️ Retail</span>
+                    </div>
+                    <div class="establishments-grid" id="retail-establishments">
+                        </div>
+                </div>
+                
+                <div class="establishments-section">
+                    <div class="category-header">
+                        <span>✈️ Viajes</span>
+                    </div>
+                    <div class="establishments-grid" id="travel-establishments">
+                        </div>
+                </div>
+                
+                <div class="establishments-section">
+                    <div class="category-header">
+                        <span>🔧 Servicios</span>
+                    </div>
+                    <div class="establishments-grid" id="services-establishments">
+                        </div>
+                </div>
+                
+                <div class="establishments-section">
+                    <div class="category-header">
+                        <span>🎭 Entretenimiento</span>
+                    </div>
+                    <div class="establishments-grid" id="entertainment-establishments">
+                        </div>
+                </div>
+                
+                <div class="establishments-section">
+                    <div class="category-header">
+                        <span>❤️ Puntos Con Causa</span>
+                    </div>
+                    <div class="establishments-grid" id="cause-establishments">
+                        </div>
+                </div>
+            </div>
+            
+            <div class="disclaimer">
+                <p><strong>Nota:</strong> Los cálculos son estimados basados en los términos y condiciones vigentes del programa Membership Rewards®. El valor de los puntos puede variar según promociones y establecimientos específicos. Consulte los términos completos en <a href="https://www.americanexpress.com/es-mx/beneficios/recompensas/membership-rewards" target="_blank">americanexpress.com</a>.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Tipo de cambio aproximado (debería actualizarse regularmente)
+        const USD_TO_MXN = 17.0;
+        
+        // Catálogo de logos
+        const logos = {
+            "American Express": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222851/amigos-de-paradores_hgdeft.png",
+            
+            // Logos de Establecimientos - Agrega aquí las URLs de cada uno
+            "Chedraui": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222851/chedraui_icdkor.png",
+            "City Market": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222852/city-market_yxastc.png",
+            "Cristal Joyas": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222852/cristal-joyas_swerdx.png",
+            "Culto Fútbol": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222853/culto-futbol_lge2sb.webp",
+            "El Palacio de Hierro": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222853/el-palacio-de-hierro_ir7cfi.png",
+            "Farmacias Especializadas": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227434/farmacias-especializadas_yszyk9.avif",
+            "Fresko": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227434/fresko_iem0av.avif",
+            "H&M": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227433/h_m_twyuwu.avif",
+            "Home Depot": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227433/home-depot_xb8qic.avif",
+            "Ikea": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227432/ikea_up6jdq.avif",
+            "Innovasport": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227432/innovasport_r6f8l8.avif",
+            "Innvictus": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227432/innvictus_hu40yx.avif",
+            "La Comer": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227430/la-comer_nocxsg.avif",
+            "MacStore": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227430/macstore_hckaxw.avif",
+            "Scuderia F": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227430/scuderia-f_sjtjnr.avif",
+            "Selecto Chedraui": "https://res.cloudinary.com/dhlt19two/image/upload/v1758227429/selecto-chedraui_qt9lk2.avif",
+            "Sumesa": "https://res.cloudinary.com/dhlt19two/image/upload/v1761766565/c7be7e5cb63d455ca672d7b60cc6ea58-Sumesa_q8ywd3.avif",
+            "Tempur Pedic": "https://res.cloudinary.com/dhlt19two/image/upload/v1761766755/descarga_zclxb4.jpg",
+            "Vinoteca": "https://res.cloudinary.com/dhlt19two/image/upload/v1761766626/d4add03f72724bcea1c1309ced7d0ccb-LOGO_VINOTECA_NEGRO_VERSION_1_y2uwzy.avif",
+            "ADO": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767192/5613f98b53094ab58b2dd8c2ec170dd6-LOGO-ADO-1000X225_gkthuy.avif",
+            "Avis": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767192/8186646276da4e1ab3991cc92e4973b0-Avis_logo_Red_djqr4x.avif",
+            "Hertz": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767192/6d0af462347949348c8d8a3b48272118-HERTZ_xsvlez.avif",
+            "Mundo Cruceros y Viajes": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767190/2782e1e0e2ce4aaf8ec07d34215acbc4-MCyV_mnljzg.avif",
+            "Mundomex": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767190/14b07bacafaa44b29151da0b79b6e117-16_Mundomex_dxmlw0.avif",
+            "NAO Travel Collection": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767190/927cf2057e4d4e40b1a2e39f34122a62-LOGO-NAO-1000X225_eulmog.avif",
+            "Colegio Alemán": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767599/d839976b95ce4b4a9173895542308af5-LOGO-COLEGIO-ALEMAN-1000X225_njow29.avif",
+            "GNP (pago de deducibles de autos)": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767598/9a2e553201b449c298c05c5b3c4fed70-30_GNP_dgvsn2.avif",
+            "HDI Seguros": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767596/a922917e2f614f78b48604723d47bb9f-HDI_HORIZONTAL_Grabado_dz3hjc.avif",
+            "La Salle": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767595/02865f5244e34222810bef6d72031f3b-La_Salle_rblupg.avif",
+            "MetLife": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767595/b6cc98521c844217af3590cc8c6c0bc8-metlife_eng_logo_rgb_z2di36.avif",
+            "Pagos Gubernamentales Chihuahua": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767594/5bfaadaa2c5d4a99a45b9bc97987b0c6-pagosgubernamentales_ocbuez.avif",
+            "Pagos Gubernamentales Durango": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767594/5bfaadaa2c5d4a99a45b9bc97987b0c6-pagosgubernamentales_ocbuez.avif",
+            "Pagos Gubernamentales Guanajuato": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767594/5bfaadaa2c5d4a99a45b9bc97987b0c6-pagosgubernamentales_ocbuez.avif",
+            "Pagos Gubernamentales Quintana Roo": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767594/5bfaadaa2c5d4a99a45b9bc97987b0c6-pagosgubernamentales_ocbuez.avif",
+            "Pagos Gubernamentales Sonora": "https://res.cloudinary.com/dhlt19two/image/upload/v1761767594/5bfaadaa2c5d4a99a45b9bc97987b0c6-pagosgubernamentales_ocbuez.avif",
+            "PASE": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768130/8012a2dbf54e4a5c9384a13981257671-PASE_b7eesj.avif",
+            "Payments Portal by Amex": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768129/448304c28ccc42cf892565749855ceb5-19_PaymentsPortalbyAMEX_ytubjb.avif",
+            "Peterson": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768128/76bcac579d5f4a29a868ca35c9a391ac-Peterson_mtomyo.avif",
+            "Prada": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768126/d7f497f954214cb68b4a9675ea14c4ef-31_PradaFisica_z0soy9.avif",
+            "Telmex": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768126/b27b5201b717471f991bd335b95929f5-24_Telmex_zegph9.avif",
+            "Tecnológico de Monterrey": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768125/7e8e7a98715d41f990d5aff30aa484cb-ITESM_hlwuhd.avif",
+            "The American School Foundation": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768125/fb406fd835d34c389023a12e2a23a6d7-ASF_pr7j6u.avif",
+            "UNITEC": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768469/be032f1f9e6d4aaeba46ed1a8643ab7d-Unitec_1000x255px_vq8mr2.avif",
+            "Universidad Panamericana": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768467/8f2855bbc47f4143952dc3364f19d983-Universidad_Panamericana_Horizontal_em8xes.avif",
+            "UVM": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768467/9f4f335f8a144e6ebc5bce6923979347-UVM_1000x255px_xwjydx.avif",
+            "Winpenny": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768466/c0a8fe95c80e4b18833d88990e4bba8a-Winpenny_1000x250_xt7ukc.avif",
+            "Superboletos": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768464/46706f68ea84476699123fb81d33281f-22_Boletos_yhgv49.avif",
+            "Cruz Roja Mexicana": "https://res.cloudinary.com/dhlt19two/image/upload/v1761768464/cc272f9e085b4f4bb8e656dfe7b84c41-CruzRozaMexicana_utz0sp.jpg",
+            
+            // Logos de Programas de Transferencia - Agrega aquí las URLs de cada uno
+            "Aeromexico Rewards": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222851/aeromexico-rewards_ulcyqm.png",
+            "Marriott Bonvoy": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222854/marriott-bonvoy_ovf48a.jpg",
+            "Hilton Honors": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222853/hilton-honors_jupyzw.png",
+            "Air France-KLM Flying Blue": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222851/air-france-klm-flying-blue_ipakxy.png",
+            "Virgin Atlantic Flying Club": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222855/virgin-atlantic-flying-club_h6gmkg.jpg",
+            "Amigos de Paradores": "https://res.cloudinary.com/dhlt19two/image/upload/v1758222851/amigos-de-paradores_hgdeft.png"
+        };
+        
+        // Establecimientos por categoría (basado en el documento proporcionado)
+        const establecimientos = {
+            retail: [
+                "Chedraui", "City Market", "Cristal Joyas", "Culto Fútbol", 
+                "El Palacio de Hierro", "Farmacias Especializadas", "Fresko", 
+                "H&M", "Home Depot", "Ikea", "Innovasport", "Innvictus", 
+                "La Comer", "MacStore", "Scuderia F", "Selecto Chedraui", 
+                "Sumesa", "Tempur Pedic", "Vinoteca"
+            ],
+            travel: [
+                "ADO", "Avis", "Hertz", "Mundo Cruceros y Viajes", 
+                "Mundomex", "NAO Travel Collection"
+            ],
+            services: [
+                "Colegio Alemán", "GNP (pago de deducibles de autos)", 
+                "HDI Seguros", "La Salle", "MetLife", "Pagos Gubernamentales Chihuahua",
+                "Pagos Gubernamentales Durango", "Pagos Gubernamentales Guanajuato",
+                "Pagos Gubernamentales Quintana Roo", "Pagos Gubernamentales Sonora",
+                "PASE", "Payments Portal by Amex", "Peterson", "Prada",
+                "Telmex", "Tecnológico de Monterrey", "The American School Foundation",
+                "UNITEC", "Universidad Panamericana", "UVM", "Winpenny"
+            ],
+            entertainment: [
+                "Superboletos"
+            ],
+            cause: [
+                "Cruz Roja Mexicana"
+            ]
+        };
+        
+        // Promociones activas (basado en el documento)
+        const promociones = [
+            {
+                nombre: "Doble valor en MacStore",
+                descripcion: "Doble valor en puntos (1,000 pts = $200 MXN) en compras a Meses Sin Intereses en MacStore Online del 19 al 27 de diciembre de 2025.",
+                vigencia: "19-27 Dic 2025",
+                valor: 0.20 // $200 por cada 1000 puntos = $0.20 por punto
+            },
+            {
+                nombre: "Triple valor en Chedraui",
+                descripcion: "Triple valor en puntos (1,000 pts = $300 MXN) en compras en chedraui.com.mx y App de Chedraui del 5 al 7 de diciembre de 2025.",
+                vigencia: "5-7 Dic 2025",
+                valor: 0.30 // $300 por cada 1000 puntos = $0.30 por punto
+            },
+            {
+                nombre: "50% más valor en establecimientos participantes",
+                descripcion: "50% más valor en puntos (1,000 pts = $150 MXN) en compras en línea en establecimientos participantes del 1 al 31 de diciembre de 2025.",
+                vigencia: "1-31 Dic 2025",
+                valor: 0.15 // $150 por cada 1000 puntos = $0.15 por punto
+            }
+        ];
+        
+        // Modificado: Lista completa de programas de transferencia
+        const programasTransferencia = [
+            {
+                nombre: "Aeromexico Rewards",
+                conversion: "1:1.15",
+                bono: "Hasta 40% adicional para primera transferencia",
+                vigencia: "2-30 Dic 2025"
+            },
+            {
+                nombre: "Marriott Bonvoy",
+                conversion: "1:1.30",
+                bono: "30% adicional",
+                vigencia: "1-30 Dic 2025"
+            },
+            {
+                nombre: "Hilton Honors",
+                conversion: "1:1.30",
+                bono: "30% adicional",
+                vigencia: "1-30 Dic 2025"
+            },
+            {
+                nombre: "Air France-KLM Flying Blue",
+                conversion: "1:1",
+                bono: "Bonos promocionales frecuentes",
+                vigencia: "Variable"
+            },
+            {
+                nombre: "Virgin Atlantic Flying Club",
+                conversion: "1:1",
+                bono: "Sin bono en este momento",
+                vigencia: "N/A"
+            },
+            {
+                nombre: "Amigos de Paradores",
+                conversion: "60:1",
+                bono: "Sin bono en este momento",
+                vigencia: "N/A"
+            }
+        ];
+        
+        // Función para mostrar la pestaña seleccionada
+        function showTab(tabName) {
+            // Ocultar todos los contenidos de pestañas
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Mostrar la pestaña seleccionada
+            document.getElementById(tabName).classList.add('active');
+            
+            // Actualizar botones de pestañas
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelector(`[onclick="showTab('${tabName}')"]`).classList.add('active');
+            
+            // Si es la pestaña de establecimientos, cargarlos
+            if (tabName === 'establecimientos') {
+                setTimeout(cargarEstablecimientos, 100);
+            }
+        }
+        
+        // Función para dar formato al input
+        function formatInput(input) {
+            let value = input.value.replace(/[^0-9]/g, '');
+            if (value === '') {
+                input.value = '';
+                return;
+            }
+            let number = parseInt(value, 10);
+            input.value = `$${number.toLocaleString('es-MX')}`;
+        }
+        
+        // Función para calcular los beneficios
+        function calcularBeneficios() {
+            const gastoTotalInput = document.getElementById('gastoTotal');
+            // Corregido: Limpiar el valor de gastoTotal para que sea solo numérico
+            const gastoTotalValue = gastoTotalInput.value.replace(/[^0-9]/g, '');
+            const gastoTotal = parseFloat(gastoTotalValue) || 0;
+
+            const gastoPeajeInput = document.getElementById('gastoPeaje');
+            // Corregido: Limpiar el valor de gastoPeaje de la misma manera
+            const gastoPeajeValue = gastoPeajeInput.value.replace(/[^0-9]/g, '');
+            const gastoPeaje = parseFloat(gastoPeajeValue) || 0;
+            
+            // Validar entradas
+            if (gastoTotal <= 0) {
+                alert('Por favor, ingrese un monto válido para el gasto total.');
+                return;
+            }
+            
+            // Calcular puntos (1 punto por cada USD $1, usando tipo de cambio aproximado)
+            const puntosBase = Math.floor(gastoTotal / USD_TO_MXN);
+            
+            // Calcular puntos de peaje (con límite anual de 80,000 puntos)
+            const puntosPeajeMensual = Math.floor(gastoPeaje / USD_TO_MXN);
+            const puntosPeaje = Math.min(puntosPeajeMensual, 6666); // 80,000 / 12 meses
+            
+            // Puntos totales
+            const puntosTotales = puntosBase + puntosPeaje;
+            
+            // Mostrar resultados de puntos
+            mostrarResultadosPuntos(puntosBase, puntosPeaje, puntosTotales);
+            
+            // Mostrar opciones de canje
+            mostrarOpcionesCanje(puntosTotales);
+            
+            // Mostrar promociones
+            mostrarPromociones(puntosTotales);
+            
+            // Mostrar opciones de transferencia
+            mostrarOpcionesTransferencia(puntosTotales);
+            
+            // Mostrar todas las pestañas de resultados
+            document.getElementById('results-puntos').style.display = 'grid';
+            document.getElementById('results-canjes').style.display = 'grid';
+            document.getElementById('results-promociones').style.display = 'grid';
+            document.getElementById('results-transferencias').style.display = 'block';
+            
+            // Animar los resultados
+            animarResultados();
+        }
+        // Función para mostrar resultados de puntos
+        function mostrarResultadosPuntos(puntosBase, puntosPeaje, puntosTotales) {
+            const resultadosPuntos = document.getElementById('results-puntos');
+            resultadosPuntos.innerHTML = `
+                <div class="result-card">
+                    <h3>💰 Puntos por compras generales</h3>
+                    <div class="result-value">${puntosBase.toLocaleString('es-MX')} pts</div>
+                    <p class="result-description">Basado en 1 punto por cada USD $1.00 de gasto (aproximadamente MXN $${USD_TO_MXN})</p>
+                </div>
+                
+                <div class="result-card">
+                    <h3>🛣️ Puntos por gastos de peaje</h3>
+                    <div class="result-value">${puntosPeaje.toLocaleString('es-MX')} pts</div>
+                    <p class="result-description">Límite mensual de 6,666 puntos (80,000 puntos anuales)</p>
+                </div>
+                
+                <div class="result-card">
+                    <h3>🏆 Puntos totales mensuales</h3>
+                    <div class="result-value">${puntosTotales.toLocaleString('es-MX')} pts</div>
+                    <p class="result-description">Puntos acumulados estimados para este mes</p>
+                </div>
+                
+                <div class="result-card">
+                    <h3>📈 Puntos anuales proyectados</h3>
+                    <div class="result-value">${(puntosTotales * 12).toLocaleString('es-MX')} pts</div>
+                    <p class="result-description">Proyección basada en gastos mensuales consistentes</p>
+                </div>
+            `;
+        }
+        
+        // Función para mostrar opciones de canje
+        function mostrarOpcionesCanje(puntosTotales) {
+            const valorRedencionDirecta = puntosTotales * 0.10; // 10 pts = $1 MXN
+            const valorComprasOnline = puntosTotales * 0.10; // 1000 pts = $100 MXN (misma tasa)
+            
+            const resultadosCanjes = document.getElementById('results-canjes');
+            resultadosCanjes.innerHTML = `
+                <div class="result-card">
+                    <h3>💳 Redimir en "Tu Saldo con Puntos"</h3>
+                    <div class="result-value">$${valorRedencionDirecta.toLocaleString('es-MX', {maximumFractionDigits: 2})} MXN</div>
+                    <p class="result-description">Equivalente a $1 MXN por cada 10 puntos Membership Rewards®</p>
+                    <p class="result-description"><strong>Mínimo:</strong> 50 puntos</p>
+                </div>
+                
+                <div class="result-card">
+                    <h3>🛒 Redimir en "Compras en línea con Puntos"</h3>
+                    <div class="result-value">$${valorComprasOnline.toLocaleString('es-MX', {maximumFractionDigits: 2})} MXN</div>
+                    <p class="result-description">Equivalente a $100 MXN por cada 1,000 puntos Membership Rewards®</p>
+                    <p class="result-description"><strong>Mínimo:</strong> 30 puntos</p>
+                </div>
+                
+                <div class="result-card">
+                    <h3>🎫 Certificados de Regalo</h3>
+                    <div class="result-value">${Math.floor(puntosTotales / 1000).toLocaleString('es-MX')} certificados</div>
+                    <p class="result-description">Aproximadamente 1 certificado de $100 MXN por cada 1,000 puntos</p>
+                    <p class="result-description"><strong>Disponibles:</strong> Amazon, Liverpool y más</p>
+                </div>
+                
+                <div class="result-card">
+                    <h3>✈️ Viajes con American Express</h3>
+                    <div class="result-value">$${(valorComprasOnline * 1.5).toLocaleString('es-MX', {maximumFractionDigits: 2})} MXN</div>
+                    <p class="result-description">Hasta 50% más valor al redimir puntos para viajes</p>
+                    <p class="result-description"><strong>Ventaja:</strong> Sin fechas de bloqueo ni restricciones</p>
+                    <p class="result-description"><a href="https://www.americanexpress.com/es-mx/travel/" target="_blank">Enlace al sitio de American Express Viajes</a></p>
+                </div>
+            `;
+        }
+        
+        // Función para mostrar promociones activas
+        function mostrarPromociones(puntosTotales) {
+            let promocionesHTML = '';
+            
+            promociones.forEach(promo => {
+                const valorPromocional = puntosTotales * promo.valor;
+                
+                promocionesHTML += `
+                    <div class="result-card promo">
+                        <h3>🎁 ${promo.nombre}</h3>
+                        <div class="result-value promo">$${valorPromocional.toLocaleString('es-MX', {maximumFractionDigits: 2})} MXN</div>
+                        <p class="result-description">${promo.descripcion}</p>
+                        <div class="promo-badge">Vigencia: ${promo.vigencia}</div>
+                    </div>
+                `;
+            });
+            
+            document.getElementById('results-promociones').innerHTML = promocionesHTML;
+        }
+        
+        // Función para mostrar opciones de transferencia
+        function mostrarOpcionesTransferencia(puntosTotales) {
+            let transferenciasHTML = '<h3 class="section-title">🔄 Transferir Puntos a Programas Socios</h3>';
+            
+            programasTransferencia.forEach(programa => {
+                transferenciasHTML += `
+                    <div class="transfer-option">
+                        <div class="partner-info">
+                            <div class="partner-logo"><img src="${logos[programa.nombre]}" alt="Logo de ${programa.nombre}"></div>
+                            <div>
+                                <h4>${programa.nombre}</h4>
+                                <p class="conversion-rate">Conversión: ${programa.conversion}</p>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="bonus-indicator">+${programa.bono}</span>
+                            <p><small>Vigencia: ${programa.vigencia}</small></p>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            transferenciasHTML += `
+                <div class="warning">
+                    <strong>⚠️ Importante:</strong> Las transferencias de puntos son irrevocables. 
+                    Los puntos transferidos estarán sujetos a los términos y condiciones del programa de destino.
+                    Se aplica un máximo de 999,900 puntos por día para transferencias.
+                </div>
+            `;
+            
+            document.getElementById('results-transferencias').innerHTML = transferenciasHTML;
+        }
+        
+        // Función para cargar establecimientos
+        function cargarEstablecimientos() {
+            cargarEstablecimientosPorCategoria('retail', 'Retail');
+            cargarEstablecimientosPorCategoria('travel', 'Viajes');
+            cargarEstablecimientosPorCategoria('services', 'Servicios');
+            cargarEstablecimientosPorCategoria('entertainment', 'Entretenimiento');
+            cargarEstablecimientosPorCategoria('cause', 'Puntos Con Causa');
+            
+            // Animar los establecimientos
+            setTimeout(() => {
+                const cards = document.querySelectorAll('.establishment-card');
+                cards.forEach((card, index) => {
+                    setTimeout(() => {
+                        card.classList.add('show');
+                    }, index * 50);
+                });
+            }, 100);
+        }
+        
+        // Modificado: Se agregó el logo a las tarjetas de establecimientos
+        function cargarEstablecimientosPorCategoria(categoria, nombreCategoria) {
+            const container = document.getElementById(`${categoria}-establishments`);
+            let html = '';
+            
+            establecimientos[categoria].forEach(establecimiento => {
+                html += `
+                    <div class="establishment-card">
+                        <div class="establishment-logo">
+                            <img src="${logos[establecimiento]}" alt="Logo de ${establecimiento}">
+                        </div>
+                        <div class="establishment-info">
+                            <h4>${establecimiento}</h4>
+                            <p class="establishment-category">${nombreCategoria}</p>
+                        </div>
+                        <div class="amex-badge">AMEX</div>
+                    </div>
+                `;
+            });
+            
+            container.innerHTML = html;
+        }
+        
+        // Función para animar resultados
+        function animarResultados() {
+            const cards = document.querySelectorAll('.result-card');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.classList.add('show');
+                }, index * 200);
+            });
+        }
+        
+        // Cargar establecimientos al abrir la página si se va directamente a esa pestaña
+        if (window.location.hash === '#establecimientos') {
+            setTimeout(() => {
+                showTab('establecimientos');
+            }, 500);
+        }
+    </script>
+</body>
+</html>

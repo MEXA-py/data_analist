@@ -1,0 +1,9 @@
+{
+  "fecha_procesamiento": "2025-11-18T13:39:55.689243",
+  "archivos_procesados": [
+    "c:\\Users\\Promass\\Documents\\HILARIO\\proyecto_etl\\data\\processed\\retencion_normalizada_20251118_133955.json",
+    "c:\\Users\\Promass\\Documents\\HILARIO\\proyecto_etl\\data\\processed\\asignacion_normalizada_20251118_133955.json",
+    "c:\\Users\\Promass\\Documents\\HILARIO\\proyecto_etl\\data\\processed\\servicios_atom_normalizados_20251118_133955.json"
+  ],
+  "total_registros": 3101
+}

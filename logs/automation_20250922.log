@@ -1,0 +1,28 @@
+2025-09-22 07:20:01,722 - INFO - ============================================================
+2025-09-22 07:20:01,722 - INFO - 🤖 INICIANDO AUTOMATIZACIÓN BOT RETENCIÓN ATOM
+2025-09-22 07:20:01,723 - INFO - 📅 Fecha/Hora inicio: 2025-09-22 07:20:01
+2025-09-22 07:20:01,724 - INFO - ============================================================
+2025-09-22 07:20:01,724 - INFO - 📋 Paso 1/3: Carga JSON a SQL Server
+2025-09-22 07:20:01,724 - INFO - 🚀 Iniciando: Carga JSON a SQL Server
+2025-09-22 07:20:19,858 - INFO - ✅ Completado exitosamente: Carga JSON a SQL Server
+2025-09-22 07:20:19,859 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-22 07:20:29,860 - INFO - 📋 Paso 2/3: Consulta SQL y carga Google Sheets
+2025-09-22 07:20:29,861 - INFO - 🚀 Iniciando: Consulta SQL y carga Google Sheets
+2025-09-22 07:20:36,652 - INFO - Output de base_marcarle_retenciones/query_sql_carga_sheet.py:
+Datos completos subidos a hoja bdd.
+
+2025-09-22 07:20:36,652 - INFO - ✅ Completado exitosamente: Consulta SQL y carga Google Sheets
+2025-09-22 07:20:36,653 - INFO - ⏱️ Esperando 10 segundos antes del siguiente paso...
+2025-09-22 07:20:46,653 - INFO - 📋 Paso 3/3: Envío de correo de resumen
+2025-09-22 07:20:46,656 - INFO - 🚀 Iniciando: Envío de correo de resumen
+2025-09-22 07:20:48,075 - INFO - Output de base_marcarle_retenciones/correo_retencion.py:
+Correo enviado correctamente.
+
+2025-09-22 07:20:48,076 - INFO - ✅ Completado exitosamente: Envío de correo de resumen
+2025-09-22 07:20:48,077 - INFO - ⏱️ Esperando 5 segundos antes del siguiente paso...
+2025-09-22 07:20:53,077 - INFO - ============================================================
+2025-09-22 07:20:53,078 - INFO - 📊 RESUMEN DE EJECUCIÓN
+2025-09-22 07:20:53,080 - INFO - 📅 Hora fin: 2025-09-22 07:20:53
+2025-09-22 07:20:53,081 - INFO - ⏱️ Duración total: 0:00:51.355616
+2025-09-22 07:20:53,081 - INFO - ✅ Scripts exitosos: 3/3
+2025-09-22 07:20:53,082 - INFO - 🎉 PROCESO COMPLETADO EXITOSAMENTE

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal WFM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-brand">
+                <img class="header-logo" src="https://res.cloudinary.com/dhlt19two/image/upload/v1763341329/WFM_Logo_a_color_1_u9oi1k.png" alt="Logo WFM">
+                <div class="header-title">
+                    <h1>WEB WFM</h1>
+                    <p>Herramientas, reportes y recursos para el área de Workforce Management</p>
+                </div>
+            </div>
+            <nav class="navbar">
+                <a href="src/components/reports/reports.html">Reportes</a>
+                <a href="/legacy/web/calculadora_final.html">Calculadoras</a>
+                <a href="src/components/projects/projects.html">Proyectos</a>
+                <a href="/legacy/intranet/botones.html">Intranet</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="dashboard-intro">
+            <h2>Centro de trabajo WFM</h2>
+            <p>Accede rápidamente a los reportes clave, calculadoras y recursos operativos que utilizamos en el día a día.</p>
+        </section>
+
+        <section class="tiles-grid">
+            <a class="tile-link" href="src/components/reports/reports.html">
+                <article class="tile">
+                    <div class="tile-icon reports">📊</div>
+                    <div class="tile-title">Bonos WFM</div>
+                    <div class="tile-desc">Sección para concentrar los reportes y tableros relacionados con bonos del área WFM.</div>
+
+                </article>
+            </a>
+
+            <a class="tile-link" href="/legacy/web/calculadora_final.html">
+                <article class="tile">
+                    <div class="tile-icon tools">🧮</div>
+                    <div class="tile-title">Calculadora Membership / Experiencias</div>
+                    <div class="tile-desc">Herramienta para estimar beneficios y escenarios de experiencias, basada en la calculadora avanzada existente.</div>
+                </article>
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Portal WFM. Uso interno.</p>
+    </footer>
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>
